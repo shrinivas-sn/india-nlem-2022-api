@@ -62,6 +62,14 @@ async function discoverPdfUrl() {
   return FALLBACK_PDF_URL;
 }
 
+/** True when every data file already holds this content, so a refresh with no news leaves no commit. */
+function isUnchanged(outDir, files) {
+  return Object.entries(files).every(([name, text]) => {
+    const p = path.join(outDir, name);
+    return fs.existsSync(p) && fs.readFileSync(p, "utf8").replaceAll("\r\n", "\n") === text;
+  });
+}
+
 async function run({ outDir = DATA_DIR, pdfPath = null } = {}) {
   let rawPath = pdfPath;
   let tmpPath = null;
@@ -93,8 +101,14 @@ async function run({ outDir = DATA_DIR, pdfPath = null } = {}) {
   }
 
   fs.mkdirSync(outDir, { recursive: true });
-  fs.writeFileSync(path.join(outDir, "medicines.json"), `${JSON.stringify(next.medicines, null, 2)}\n`);
-  fs.writeFileSync(path.join(outDir, "sections.json"), `${JSON.stringify(next.sections, null, 2)}\n`);
+  const files = {
+    "medicines.json": `${JSON.stringify(next.medicines, null, 2)}\n`,
+    "sections.json": `${JSON.stringify(next.sections, null, 2)}\n`,
+  };
+  if (fs.existsSync(metaPath) && isUnchanged(outDir, files)) {
+    next.meta.fetched_at = JSON.parse(fs.readFileSync(metaPath, "utf8")).fetched_at;
+  }
+  for (const [name, text] of Object.entries(files)) fs.writeFileSync(path.join(outDir, name), text);
   fs.writeFileSync(metaPath, `${JSON.stringify(next.meta, null, 2)}\n`);
   console.log(`sections=${next.sections.length} medicines=${next.medicines.length}`);
   return next;
@@ -107,4 +121,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { run, buildDatasets, assertCountWithinDropLimit };
+module.exports = { run, isUnchanged, buildDatasets, assertCountWithinDropLimit };

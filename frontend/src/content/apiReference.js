@@ -1,8 +1,9 @@
+import { COUNTS } from '../generated/counts.js';
 export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/medicines',
-    summary: 'Search and filter 463 NLEM 2022 Schedule I medicines.',
+    summary: `Search and filter ${COUNTS.medicines} NLEM 2022 Schedule I medicines.`,
     query: 'q, section (section number or title substring), level (P|S|T), dosage, limit (default 20, max 100), offset',
     example: '/v1/medicines?level=P&section=1&limit=10',
     parameters: [
@@ -25,7 +26,7 @@ export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/sections',
-    summary: 'List all 29 NLEM 2022 therapeutic sections sorted numerically with medicine counts.',
+    summary: `List all ${COUNTS.sections} NLEM 2022 therapeutic sections sorted numerically with medicine counts.`,
     query: 'None',
     example: '/v1/sections',
     parameters: [],

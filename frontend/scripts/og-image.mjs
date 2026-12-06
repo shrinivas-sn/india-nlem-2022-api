@@ -70,7 +70,7 @@ const html = `<!doctype html>
     <div>
       <span class="tag">KEYLESS REST API · GAZETTE S.O. 5249(E)</span>
       <h1>NLEM 2022 Essential Medicines API</h1>
-      <p>437 Schedule I Medicines · 29 Therapeutic Sections · P / S / T Tiers</p>
+      <p>460+ Schedule I Medicines · Therapeutic Sections · P / S / T Tiers</p>
     </div>
     <div class="footer">
       <span>GET /v1/medicines · /v1/medicines/:serial · /v1/sections</span>

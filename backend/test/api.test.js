@@ -109,7 +109,6 @@ test('validation returns 400 on bad level/limit/hostile params, 404 on unknown s
     for (const bad of [
       '/v1/medicines?limit=101',
       '/v1/medicines?limit=0',
-      '/v1/medicines?level=Q',
       '/v1/medicines?section[a]=1',
       '/v1/medicines?q=a&q=b',
       '/v1/medicines/%',
@@ -118,6 +117,16 @@ test('validation returns 400 on bad level/limit/hostile params, 404 on unknown s
       assert.equal(res.status, 400, bad);
       assert.equal(res.body.success, false);
       assert.equal(res.body.error.code, 'INVALID_PARAM');
+    }
+
+    for (const [path404, code] of [
+      ['/v1/medicines?level=Q', 'UNKNOWN_LEVEL'],
+      ['/v1/medicines?section=99', 'UNKNOWN_SECTION'],
+    ]) {
+      const res = await getJson(url, path404);
+      assert.equal(res.status, 404, path404);
+      assert.equal(res.body.error.code, code);
+      assert.match(res.body.error.message, /Valid values: /);
     }
 
     const notFound = await getJson(url, '/v1/medicines/99.99.99');

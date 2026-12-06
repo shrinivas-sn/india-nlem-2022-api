@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { COUNTS } from '../src/generated/counts.js';
 import { API_ENDPOINTS } from '../src/content/apiReference.js';
 import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
 
@@ -11,7 +12,7 @@ export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Keyless JSON REST API indexing all 463 Schedule I medicines across 29 sections from India's NLEM 2022 (S.O. 5249(E)).`,
+    `> Keyless JSON REST API indexing all ${COUNTS.medicines} Schedule I medicines across ${COUNTS.sections} sections from India's NLEM 2022 (S.O. 5249(E)).`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -64,7 +65,11 @@ export function buildOpenApiSpec(siteUrl) {
             },
           },
           ...(hasParams ? { 400: { description: 'Validation error (`INVALID_PARAM`)' } } : {}),
-          ...(hasLookup ? { 404: { description: 'Medicine serial not found (`NOT_FOUND`)' } } : {}),
+          ...(hasLookup
+            ? { 404: { description: 'Medicine serial not found (`NOT_FOUND`)' } }
+            : hasParams
+              ? { 404: { description: 'Unknown filter value (`UNKNOWN_*`), with the valid values' } }
+              : {}),
           ...(isV1 ? { 429: { description: 'Rate limit exceeded (`RATE_LIMITED`: 100 req / 15 min / IP)' } } : {}),
         },
       },
@@ -76,7 +81,7 @@ export function buildOpenApiSpec(siteUrl) {
     info: {
       title: SITE_NAME,
       version: '1.0.0',
-      description: 'Keyless REST API indexing NLEM 2022 Schedule I medicines across 29 sections and P/S/T levels.',
+      description: `Keyless REST API indexing NLEM 2022 Schedule I medicines across ${COUNTS.sections} sections and P/S/T levels.`,
       contact: {
         name: IDENTITY.person.name,
         url: `${portalBase}/about#contact`,

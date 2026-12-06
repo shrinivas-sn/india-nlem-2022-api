@@ -61,6 +61,13 @@ function parseIntRange(raw, name, defaultVal, minVal, maxVal) {
   return n;
 }
 
+/** CONVENTIONS: an unknown enum-like value is a 404 that lists the valid values. */
+function unknownValue(name, value, valid) {
+  return new ApiError(404, `UNKNOWN_${name.toUpperCase()}`, `Unknown ${name} '${String(value).slice(0, 64)}'. Valid values: ${valid.join(', ')}.`, {
+    valid_values: valid,
+  });
+}
+
 function parseLevel(raw) {
   if (raw === undefined || raw === '') return undefined;
   if (typeof raw !== 'string') {
@@ -69,9 +76,7 @@ function parseLevel(raw) {
   const up = raw.trim().toUpperCase();
   if (!up) return undefined;
   if (!VALID_LEVELS.has(up)) {
-    throw new ApiError(400, 'INVALID_PARAM', `Invalid healthcare level '${up.slice(0, 16)}'. Valid values: P, S, T.`, {
-      valid_values: ['P', 'S', 'T'],
-    });
+    throw unknownValue('level', up, ['P', 'S', 'T']);
   }
   return up;
 }
@@ -120,6 +125,9 @@ function createNlemService({ dataDir = DEFAULT_DATA_DIR } = {}) {
     const secLow = section ? normFold(section) : null;
     const secIsNum = section ? /^\d+$/.test(section) : false;
     const dosLow = dosage ? normFold(dosage) : null;
+    if (secLow && !indexed.some((e) => (secIsNum ? e.sectionNo === section : e.sectionText.includes(secLow)))) {
+      throw unknownValue('section', section, sections.map((s) => s.section_no));
+    }
 
     const matched = [];
     for (const entry of indexed) {
