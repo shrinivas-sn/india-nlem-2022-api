@@ -58,7 +58,7 @@
   "project": {
     "slug": "india-nlem-2022",
     "name": "NLEM 2022 Essential Medicines API",
-    "repo": "",
+    "repo": "https://github.com/shrinivas-sn/india-nlem-2022-api",
     "portal": "",
     "sourceName": "National Pharmaceutical Pricing Authority (NPPA) — Gazette S.O. 5249(E)",
     "sourceUrl": "https://www.nppa.gov.in/en/nlem2022",
