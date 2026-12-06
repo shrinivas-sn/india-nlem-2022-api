@@ -1,0 +1,134 @@
+"SCHEDULE-I
+National List of Essential Medicines (NLEM) 2022
+[See paragraphs-2(t) and 2(zb)]
+(Symbols P,S and T appearing in this Schedule denote essentiality at Primary, Secondary and Tertiary
+levels respectively)
+Section 1
+Medicines used in Anaesthesia
+1.1- General Anaesthetics and Oxygen
+Medicine Level of
+Healthcare
+Dosage form(s) and strength(s)
+1.1.1 Halothane S,T Liquid for inhalation
+1.1.2 Isoflurane S,T Liquid for inhalation
+1.1.3 Ketamine P,S,T Injection 10 mg/mL
+Injection 50 mg/mL
+1.1.4 Nitrous oxide P,S,T As licensed for medical purpose
+1.1.5 Oxygen* P,S,T As licensed for medical purpose
+1.1.6 Propofol P,S,T Injection 10 mg/mL
+1.1.7 Sevoflurane S,T Liquid for inhalation
+1.1.8 Thiopentone P,S,T Powder for injection 0.5 g
+Powder for injection 1 g
+
+60 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II--SEC. 3(ii)]
+*Oxygen is also listed in Section 27.5 - Medicines for COVID-19 management
+1.2-Local Anaesthetics
+Medicine Level of
+Healthcare
+Dosage form(s) and strength(s)
+1.2.1 Bupivacaine S,T
+Injection 0.25 %
+Injection 0.5 %
+Injection 0.5 % with 7.5 % glucose
+1.2.2 Lignocaine* P,S,T
+Topical forms 2-5 %
+Injection 1 %
+Injection 2 %
+Injection 5 % with 7.5 % glucose
+1.2.3
+Lignocaine (A) + Adrenaline
+(B)
+P,S,T
+Injection 1% (A) + 1:200000
+(5 mcg/mL) (B)
+Injection 2% (A) + 1:200000
+(5 mcg/mL) (B)
+1.3- Preoperative Medication and Sedation for Short Term Procedures
+Medicine Level of
+Healthcare
+Dosage form(s) and strength(s)
+1.3.1 Atropine** P,S,T Injection 0.6 mg/mL
+*Lignocaine formulations are also listed in Section 10.2.5 cardiovascular medicines- Antiarrhythmic
+medicines
+**Atropine formulations are also listed in 
+A. Section 4.2.1 - Antidotes and Other Substances used in Management ofPoisonings/Envenomation -
+Specific
+B. Section 21.5.1 - Ophthalmological Medicines- Mydriatics
+Medicine Level of
+Healthcare
+Dosage form(s) and strength(s)
+1.3.2 Glycopyrrolate S,T Injection 0.2 mg/mL
+1.3.3 Midazolam* P,S,T
+Tablet 7.5 mg
+Nasal Spray 0.5mg
+Nasal Spray 1.25 mg
+Injection 1 mg/mL
+Injection 5 mg/mL
+1.3.4 Morphine** P,S,T Injection 10 mg/mL
+Injection 15 mg/mL
+Section 1.4 -Muscle Relaxants and Cholinesterase Inhibitors
+Medicine Level of
+Healthcare
+Dosage form(s) and strength(s)
+1.4.1 Atracurium S,T Injection 10 mg/mL
+
+[ II-- 3(ii)]    :  61
+1.4.2 Baclofen S,T Tablet 5 mg
+Tablet 10 mg
+Tablet 20 mg
+*Midazolam formulations are also listed in -
+A. Section 5.1.7- Medicines used in Neurological DisordersAnticonvulsants/ Antiepileptics
+B. Section 7.4.12- Anti-cancer agents including Immunosuppressives, and Medicines used in
+Palliative Care
+**Morphine formulations are also listed in -
+A. Section 2.2.2- Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs),
+Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders - Opioid
+Medicine
+Level of
+Healthcare
+Dosage form(s) and strength(s)
+23.2.2.1 Lithium S,T Tablet 300 mg
+23.2.2.2
+Sodium valproate** P,S,T
+Tablet 200 mg
+Tablet 300 mg
+Tablet 500 mg
+Modified Release 
+Tablet 300 mg
+Tablet 500 mg
+23.2.2.3 Carbamazepine*** P,S,T
+Tablet 100 mg
+Tablet 200 mg
+Tablet 400 mg
+Modified Release 
+Tablet 200 mg
+Tablet 400 mg
+Oral liquid 100 mg/5 mL (p)
+*Fluoxetine formulations are also listed in -
+A. Section 7.4.6 - Anti-cancer agents including Immunosuppressives, and Medicines used inPalliative
+are- Medicines used in Palliative Care
+B. Section 7.4.6 - Medicines used in treatment of psychiatric Disorders - Medicines used inobsessive
+compulsive disorders and panic attacks
+** Sodium Valproate formulations are also listed in Section 5.1.10 - Medicines used in Neurological
+Disorders -Anticonvulsants / antiepileptics
+***Carbamazepine formulations are also listed in Section 5.1.1 - Medicines used in
+Neurological Disorders- Anticonvulsants / antiepileptics
+23.3 - Medicines used in Generalized Anxiety and Sleep Disorders
+Medicine
+Level of
+Healthcare Dosage form(s) and strength(s)
+23.3.1 Clonazepam P,S,T
+Tablet 0.25 mg
+Tablet 0.5 mg
+Tablet 1 mg
+23.3.2 Zolpidem P,S,T Tablet 5 mg
+Tablet 10 mg
+23.4 - Medicines used in Obsessive Compulsive Disorders and Panic attacks
+Medicine
+Level of
+Healthcare
+Dosage form(s) and strength(s)
+
+104 THE GAZETTE OF INDIA : EXTRAORDINARY [PART II--SEC. 3(ii)]
+23.4.1 Clomipramine P,S,T
+Capsule 10 mg
