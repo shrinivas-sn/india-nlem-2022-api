@@ -1,0 +1,12 @@
+{
+  "summary": "Keyless REST API indexing all 437 Schedule I medicines across 29 therapeutic sections and P/S/T levels from India's NLEM 2022.",
+  "problem": "India's official NLEM 2022 schedule is distributed as a bilingual 7,187-line Gazette PDF without searchable JSON endpoints or healthcare-level filtering.",
+  "whyBuilt": "Public health teams, hospital formularies, and civic developers needed a zero-auth reference API distinct from ceiling-price datasets.",
+  "howMade": "Ingest extracts English Schedule I tables from NPPA's official NLEM 2022 PDF (S.O. 5249(E)) into normalized medicine and section JSONs.",
+  "audiences": [
+    "Public health informatics and hospital formulary teams",
+    "Essential-medicine researchers and health-policy analysts",
+    "Civic health developers and open-data tools"
+  ],
+  "updated": "2026-12-06"
+}
