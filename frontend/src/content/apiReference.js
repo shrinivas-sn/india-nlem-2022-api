@@ -2,7 +2,7 @@ export const API_ENDPOINTS = [
   {
     method: 'GET',
     path: '/v1/medicines',
-    summary: 'Search and filter 437 NLEM 2022 Schedule I medicines.',
+    summary: 'Search and filter 463 NLEM 2022 Schedule I medicines.',
     query: 'q, section (section number or title substring), level (P|S|T), dosage, limit (default 20, max 100), offset',
     example: '/v1/medicines?level=P&section=1&limit=10',
     parameters: [

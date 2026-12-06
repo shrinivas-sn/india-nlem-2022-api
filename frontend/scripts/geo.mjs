@@ -1,13 +1,17 @@
-import { writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { API_ENDPOINTS } from '../src/content/apiReference.js';
 import { ATTRIBUTION, SITE_NAME } from '../src/content/site.js';
+
+const CONTENT_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
+const IDENTITY = JSON.parse(readFileSync(join(CONTENT_DIR, 'identity.json'), 'utf8'));
 
 export function buildLlmsTxt(siteUrl) {
   const lines = [
     `# ${SITE_NAME}`,
     '',
-    `> Keyless JSON REST API indexing all 437 Schedule I medicines across 29 sections from India's NLEM 2022 (S.O. 5249(E)).`,
+    `> Keyless JSON REST API indexing all 463 Schedule I medicines across 29 sections from India's NLEM 2022 (S.O. 5249(E)).`,
     '',
     `Base URL: ${siteUrl}`,
     `Attribution: ${ATTRIBUTION}`,
@@ -66,12 +70,18 @@ export function buildOpenApiSpec(siteUrl) {
       },
     };
   }
+  const portalBase = IDENTITY.project.portal || siteUrl;
   return {
     openapi: '3.1.0',
     info: {
       title: SITE_NAME,
       version: '1.0.0',
       description: 'Keyless REST API indexing NLEM 2022 Schedule I medicines across 29 sections and P/S/T levels.',
+      contact: {
+        name: IDENTITY.person.name,
+        url: `${portalBase}/about#contact`,
+        email: IDENTITY.contact.primaryEmail,
+      },
     },
     servers: [{ url: siteUrl }],
     paths,

@@ -4,7 +4,7 @@ export const PAGE_META = {
   home: {
     title: 'NLEM 2022 API | Essential Medicines Schedule I',
     description:
-      'Keyless REST API indexing 437 Schedule I medicines across 29 therapeutic sections and Primary/Secondary/Tertiary tiers.',
+      'Keyless REST API indexing 463 Schedule I medicines across 29 therapeutic sections and Primary/Secondary/Tertiary tiers.',
   },
   docs: {
     title: 'API Docs | NLEM 2022 Essential Medicines API',

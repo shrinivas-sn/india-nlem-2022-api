@@ -4,6 +4,7 @@ const { describe, it } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const { parseScheduleXml } = require("../ingest/parse.js");
 const { buildDatasets, assertCountWithinDropLimit } = require("../ingest/run.js");
 
 const FIXTURES_DIR = path.join(__dirname, "fixtures");
@@ -15,6 +16,42 @@ describe("india-nlem-2022 ingest pipeline", () => {
     assert.ok(out.medicines.length >= 12);
     assert.ok(out.sections.length >= 2);
     assert.equal(out.meta.counts.medicines, out.medicines.length);
+  });
+
+  it("parses pdftohtml XML coordinates across page breaks and 2-part serials", () => {
+    const xml = `<page number="63" height="1262" width="893">
+      <text top="500" left="415"><b>Section 3</b></text>
+      <text top="530" left="250"><b>Antiallergics and Medicines used in Anaphylaxis</b></text>
+      <text top="653" left="91">3.1</text>
+      <text top="653" left="180">Adrenaline</text>
+      <text top="653" left="381">P,S,T</text>
+      <text top="653" left="506">Injection 1 mg/mL</text>
+    </page>
+    <page number="70" height="1262" width="893">
+      <text top="500" left="415"><b>Section 6</b></text>
+      <text top="530" left="250"><b>Anti-infective Medicines</b></text>
+      <text top="741" left="91"><b>6.2.1</b></text>
+      <text top="741" left="162"><b>Beta-lactam Medicines</b></text>
+      <text top="983" left="91">6.2.1.12</text>
+      <text top="983" left="180">Cloxacillin</text>
+      <text top="983" left="381">P,S,T</text>
+      <text top="983" left="506">Capsule 500 mg</text>
+      <text top="1124" left="180">Piperacillin (A) + Tazobactam</text>
+      <text top="1143" left="180">(B)</text>
+      <text top="1068" left="506">Powder for Injection 1000 mg</text>
+    </page>
+    <page number="71" height="1262" width="893">
+      <text top="91" left="91">6.2.1.13</text>
+      <text top="91" left="381">T</text>
+      <text top="91" left="506">(A) + 250 mg (B)</text>
+    </page>`;
+    const { sections, medicines } = parseScheduleXml(xml);
+    assert.equal(sections.length, 2);
+    const adr = medicines.find((m) => m.serial === "3.1");
+    assert.equal(adr.name, "Adrenaline");
+    const pip = medicines.find((m) => m.serial === "6.2.1.13");
+    assert.equal(pip.name, "Piperacillin (A) + Tazobactam (B)");
+    assert.deepEqual(pip.levels, ["T"]);
   });
 
   it("throws and refuses write on >10% accidental count drop", () => {

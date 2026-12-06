@@ -38,6 +38,25 @@ test('known-truth NLEM 2022 medicines: 1.1.1 Halothane, 1.1.3 Ketamine, and 25.1
     assert.equal(m3.status, 200);
     assert.equal(m3.body.data.name, 'Ringer lactate');
     assert.deepEqual(m3.body.data.dosage_forms, ['Injection (as per IP)']);
+
+    const m4 = await getJson(url, '/v1/medicines/2.1.3');
+    assert.equal(m4.status, 200);
+    assert.equal(m4.body.data.name, 'Ibuprofen');
+    assert.match(m4.body.data.section_title, /Rheumatoid Disorders/);
+
+    const m5 = await getJson(url, '/v1/medicines/5.1.1');
+    assert.equal(m5.status, 200);
+    assert.equal(m5.body.data.name, 'Carbamazepine');
+    assert.ok(!JSON.stringify(m5.body.data).includes('\uFFFD'));
+
+    const m6 = await getJson(url, '/v1/medicines/12.1.1');
+    assert.equal(m6.status, 200);
+    assert.equal(m6.body.data.name, 'Fluorescein');
+    assert.deepEqual(m6.body.data.levels, ['S', 'T']);
+
+    const m7 = await getJson(url, '/v1/medicines/6.2.1.13');
+    assert.equal(m7.status, 200);
+    assert.equal(m7.body.data.name, 'Piperacillin (A) + Tazobactam (B)');
   } finally {
     await new Promise((r) => server.close(r));
   }
@@ -50,7 +69,7 @@ test('filtering by section, P/S/T level, dosage, sections list, meta, and CORS *
     const health = await getJson(url, '/health');
     assert.equal(health.status, 200);
     assert.equal(health.headers.get('access-control-allow-origin'), '*');
-    assert.equal(health.body.data.counts.medicines, 437);
+    assert.equal(health.body.data.counts.medicines, 463);
 
     const primary = await getJson(url, '/v1/medicines?level=p&dosage=Tablet&limit=10');
     assert.equal(primary.status, 200);

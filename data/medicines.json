@@ -156,7 +156,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.2 - Local Anaesthetics",
+    "subsection": "1.1 - General Anaesthetics and Oxygen",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -177,7 +177,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.2 - Local Anaesthetics",
+    "subsection": "1.1 - General Anaesthetics and Oxygen",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -198,7 +198,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.2 - Local Anaesthetics",
+    "subsection": "1.1 - General Anaesthetics and Oxygen",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -370,7 +370,7 @@
   },
   {
     "serial": "2.1.1",
-    "name": "Acetylsalicylicacid",
+    "name": "Acetylsalicylic acid",
     "levels": [
       "P",
       "S",
@@ -382,7 +382,7 @@
       "Tablet 300 mg to 500 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.1 - Non-opioid Analgesics, Antipyretics and Non-steroidal Anti- inflammatory Drugs",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -401,7 +401,7 @@
       "Injection 25 mg/mL"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.1 - Non-opioid Analgesics, Antipyretics and Non-steroidal Anti- inflammatory Drugs",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -421,7 +421,7 @@
       "Oral liquid 100 mg/5 mL (p)"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.1 - Non-opioid Analgesics, Antipyretics and Non-steroidal Anti- inflammatory Drugs",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -440,7 +440,7 @@
       "Oral liquid 100 mg/5 mL (p)"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.1 - Non-opioid Analgesics, Antipyretics and Non-steroidal Anti- inflammatory Drugs",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -465,7 +465,7 @@
       "Suppository 170 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.1 - Non-opioid Analgesics, Antipyretics and Non-steroidal Anti- inflammatory Drugs",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -482,7 +482,7 @@
       "Injection 50 mcg/mL"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.2 - Opioid Analgesics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -502,7 +502,7 @@
       "Injection 15 mg/mL"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.2 - Opioid Analgesics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -521,7 +521,7 @@
       "Injection 50 mg/mL"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.2 - Opioid Analgesics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -540,7 +540,7 @@
       "Tablet 300 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -558,7 +558,7 @@
       "Tablet 0.5 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
     "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -576,8 +576,8 @@
       "Tablet 50 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
-    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
+    "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -595,8 +595,8 @@
       "Tablet 400 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
-    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
+    "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -615,8 +615,8 @@
       "Tablet 10 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
-    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
+    "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -632,9 +632,129 @@
       "Tablet 500 mg"
     ],
     "section_no": "2",
-    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat",
-    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
+    "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
+    "subsection": "2.3 - Medicines used to treat Gout",
     "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.1",
+    "name": "Adrenaline",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 1 mg/mL"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.2",
+    "name": "Cetirizine",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Oral liquid 5 mg/5 mL (p)"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.3",
+    "name": "Dexamethasone",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 0.5 mg",
+      "Tablet 2 mg",
+      "Tablet 4 mg",
+      "Oral liquid 0.5 mg/5 mL (p)",
+      "Injection 4 mg/mL"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.4",
+    "name": "Hydrocortisone",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 5 mg",
+      "Tablet 10 mg",
+      "Powder for Injection 100 mg",
+      "Powder for Injection 200 mg"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.5",
+    "name": "Pheniramine",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 22.75 mg/mL"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "3.6",
+    "name": "Prednisolone",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 5 mg",
+      "Tablet 10 mg",
+      "Tablet 20 mg",
+      "Oral liquid 5 mg/5 mL (p)",
+      "Oral liquid 15 mg/5 mL (p)"
+    ],
+    "section_no": "3",
+    "section_title": "Antiallergics and Medicines used in Anaphylaxis",
+    "subsection": null,
+    "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
@@ -647,8 +767,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Powder (as licensed)",
-      "4.2 Specific"
+      "Powder (as licensed)"
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
@@ -828,8 +947,8 @@
       "T"
     ],
     "dosage_forms": [
-      "Soluble/ liquid polyvalent -As licensed",
-      "Lyophilized polyvalent -As licensed"
+      "Soluble/ liquid polyvalent - As licensed",
+      "Lyophilized polyvalent - As licensed"
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
@@ -884,7 +1003,7 @@
       "Tablet 100 mg",
       "Tablet 200 mg",
       "Tablet 400 mg",
-      "Modified Release �",
+      "Modified Release –",
       "Tablet 200 mg",
       "Tablet 400 mg",
       "Oral liquid 100 mg/5 mL (p)"
@@ -1029,7 +1148,7 @@
       "Tablet 30 mg",
       "Tablet 60 mg",
       "Oral liquid 20 mg/5 mL (p)",
-      "S,T Injection 200 mg/mL"
+      "Injection 200 mg/mL"
     ],
     "section_no": "5",
     "section_title": "Medicines used in Neurological Disorders",
@@ -1073,11 +1192,11 @@
     ],
     "dosage_forms": [
       "Tablet 500 mg",
-      "Modified Release �",
+      "Modified Release –",
       "Tablet 300 mg",
       "Tablet 500 mg",
       "Oral liquid 200 mg/5 mL (p)",
-      "S,T Injection 100 mg/mL"
+      "Injection 100 mg/mL"
     ],
     "section_no": "5",
     "section_title": "Medicines used in Neurological Disorders",
@@ -1088,7 +1207,7 @@
   },
   {
     "serial": "5.2.1",
-    "name": "Acetylsalicylicacid",
+    "name": "Acetylsalicylic acid",
     "levels": [
       "P",
       "S",
@@ -1238,7 +1357,7 @@
       "Tablet 100 mg (A) + 10 mg (B)",
       "Tablet 100 mg (A) + 25 mg (B)",
       "Tablet 250 mg (A) + 25 mg (B)",
-      "Modified Release �",
+      "Modified Release –",
       "Tablet 100 mg (A) + 25 mg (B)",
       "Tablet 200 mg (A) + 50 mg (B)"
     ],
@@ -1338,14 +1457,14 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.1.1 - Intestinal Anthelminthics",
+    "subsection": "6.1.2 - Antifilarial",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "6.1.2.2",
-    "name": "Diethylcarbamazine(DEC)",
+    "name": "Diethylcarbamazine (DEC)",
     "levels": [
       "P",
       "S",
@@ -1358,7 +1477,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.1.1 - Intestinal Anthelminthics",
+    "subsection": "6.1.2 - Antifilarial",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1377,7 +1496,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.1.1 - Intestinal Anthelminthics",
+    "subsection": "6.1.2 - Antifilarial",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1418,7 +1537,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1437,14 +1556,13 @@
       "(p)",
       "Dry Syrup 125 mg (A) + 31.25",
       "(B)/ 5 mL (p)",
-      "S,T",
       "Powder for Injection 500 mg (A)",
       "+ 100 mg (B)",
-      "Powder for Injection 1 g (A) +200 mg (B)"
+      "Powder for Injection 1 g (A) + 200 mg (B)"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1463,7 +1581,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1478,12 +1596,12 @@
     ],
     "dosage_forms": [
       "Powder for Injection 6 lac units Powder for",
-      "Injection 12 lac unitsPowder for injection 24",
+      "Injection 12 lac units Powder for injection 24",
       "lac units"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1502,7 +1620,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1522,7 +1640,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1541,7 +1659,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1561,7 +1679,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1580,7 +1698,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1598,7 +1716,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1618,7 +1736,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1635,16 +1753,32 @@
       "Capsule 250 mg",
       "Capsule 500 mg",
       "Oral Liquid 125 mg/5 mL (p)",
-      "Powder for Injection 250 mg",
-      "Piperacillin (A) +Tazobactam",
-      "(B)",
-      "Powder for Injection 1000 mg",
-      "(A) + 125 mg (B)",
-      "Powder for Injection 2000 mg"
+      "Powder for Injection 250 mg"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "6.2.1.13",
+    "name": "Piperacillin (A) + Tazobactam (B)",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Powder for Injection 1000 mg",
+      "(A) + 125 mg (B)",
+      "Powder for Injection 2000 mg",
+      "(A) + 250 mg (B)",
+      "Powder for Injection 4000 mg",
+      "(A) + 500 mg (B)"
+    ],
+    "section_no": "6",
+    "section_title": "Anti-infective Medicines",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1656,13 +1790,13 @@
       "T"
     ],
     "dosage_forms": [
-      "Powder for Injection 500 mg (astrihydrate)",
+      "Powder for Injection 500 mg (as trihydrate)",
       "Powder for Injection 1000 mg",
       "(as trihydrate)"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2 - Antibacterials",
+    "subsection": "6.2.1 - Beta-lactam Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1770,7 +1904,7 @@
   },
   {
     "serial": "6.2.2.6",
-    "name": "Co-trimoxazole [Sulphamethoxazole (A) + Trimethoprim(B)]",
+    "name": "Co-trimoxazole [Sulphamethoxazole (A) + Trimethoprim (B)]",
     "levels": [
       "P",
       "S",
@@ -1940,7 +2074,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.3 - Antileprosy Medicines",
+    "subsection": "6.2.2 - Other Antibacterials",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1959,7 +2093,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.3 - Antileprosy Medicines",
+    "subsection": "6.2.2 - Other Antibacterials",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -1978,7 +2112,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.3 - Antileprosy Medicines",
+    "subsection": "6.2.2 - Other Antibacterials",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2004,12 +2138,12 @@
   },
   {
     "serial": "6.4.2",
-    "name": "Bedaquiline T",
+    "name": "Bedaquiline",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 100 mg"
+      "Tablet 100 mg"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2075,12 +2209,12 @@
   },
   {
     "serial": "6.4.6",
-    "name": "Delamanid T",
+    "name": "Delamanid",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg"
+      "Tablet 50 mg"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2294,7 +2428,7 @@
     ],
     "dosage_forms": [
       "a) Amphotericin B (conventional) -",
-      "Injection 50mg/vial",
+      "Injection 50 mg/vial",
       "b) Lipid Amphotericin B -",
       "Injection 50 mg/vial",
       "c) Liposomal Amphotericin B - Injection",
@@ -2340,7 +2474,7 @@
       "Tablet 200 mg",
       "Tablet 400 mg",
       "Oral liquid 50 mg/ 5 mL (p)",
-      "S,T Injection 200 mg / 100 mL"
+      "Injection 200 mg / 100 mL"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2460,7 +2594,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.6.1 - Antiherpes Medicines",
+    "subsection": "6.5 - Antifungal Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2474,7 +2608,7 @@
     ],
     "dosage_forms": [
       "Tablet 450 mg",
-      "Powder for oral solution 50mg / mL"
+      "Powder for oral solution 50 mg / mL"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2509,7 +2643,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Tablet 60 mg (A) + 30 mg (B)(p)",
+      "Tablet 60 mg (A) + 30 mg (B) (p)",
       "Tablet 600 mg (A) + 300 mg (B)"
     ],
     "section_no": "6",
@@ -2628,13 +2762,13 @@
   },
   {
     "serial": "6.7.1.9",
-    "name": "Zidovudine (A) +Lamivudine (B)",
+    "name": "Zidovudine (A) + Lamivudine (B)",
     "levels": [
       "S",
       "T"
     ],
     "dosage_forms": [
-      "Tablet 60 mg (A) + 30 mg (B)(p)",
+      "Tablet 60 mg (A) + 30 mg (B) (p)",
       "Tablet 300 mg (A) + 150 mg (B)"
     ],
     "section_no": "6",
@@ -2646,13 +2780,13 @@
   },
   {
     "serial": "6.7.1.10",
-    "name": "Zidovudine (A) +Lamivudine (B) +Nevirapine (C)",
+    "name": "Zidovudine (A) + Lamivudine (B) + Nevirapine (C)",
     "levels": [
       "S",
       "T"
     ],
     "dosage_forms": [
-      "Tablet 60 mg (A) + 30 mg (B) +50 mg (C)",
+      "Tablet 60 mg (A) + 30 mg (B) + 50 mg (C)",
       "(p)",
       "Tablet 300 mg (A) + 150 mg (B)",
       "+ 200 mg (C)"
@@ -2744,7 +2878,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Tablet 300 mg (A) +Tablet 100 mg (B)"
+      "Tablet 300 mg (A) + Tablet 100 mg (B)"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2772,13 +2906,13 @@
   },
   {
     "serial": "6.7.4.3",
-    "name": "Darunavir (A) +Ritonavir (B)",
+    "name": "Darunavir (A) + Ritonavir (B)",
     "levels": [
       "S",
       "T"
     ],
     "dosage_forms": [
-      "Tablet 600 mg (A) +Tablet 100 mg (B)"
+      "Tablet 600 mg (A) + Tablet 100 mg (B)"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -2789,7 +2923,7 @@
   },
   {
     "serial": "6.7.4.4",
-    "name": "Lopinavir (A) +Ritonavir (B)",
+    "name": "Lopinavir (A) + Ritonavir (B)",
     "levels": [
       "S",
       "T"
@@ -2797,7 +2931,7 @@
     "dosage_forms": [
       "Tablet 100 mg (A) + 25 mg (B)",
       "Tablet 200 mg (A) + 50 mg (B)",
-      "Oral Liquid 80 mg (A) +20 mg (B) /mL (p)",
+      "Oral Liquid 80 mg (A) + 20 mg (B) /mL (p)",
       "Capsule/ Sachet (containing pellets/granules)",
       "40 mg (A) +",
       "10 mg (B) (p)"
@@ -3076,7 +3210,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.2 - Antileishmaniasis Medicines",
+    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3094,7 +3228,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.2 - Antileishmaniasis Medicines",
+    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3112,7 +3246,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.2 - Antileishmaniasis Medicines",
+    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3145,8 +3279,8 @@
       "T"
     ],
     "dosage_forms": [
-      "Tablet 400 mg (A) + 80 mg (B)Tablet 800",
-      "mg (A) + 160 mg (B)Oral liquid 200 mg (A)",
+      "Tablet 400 mg (A) + 80 mg (B) Tablet 800",
+      "mg (A) + 160 mg (B) Oral liquid 200 mg (A)",
       "+",
       "40 mg (B)/5 mL (p)"
     ],
@@ -3159,7 +3293,7 @@
   },
   {
     "serial": "6.10.1.1",
-    "name": "Artemether (A) + Lumefantrine (B)",
+    "name": "Artemether (A) Lumefantrine (B)",
     "levels": [
       "P",
       "S",
@@ -3198,7 +3332,7 @@
   },
   {
     "serial": "6.10.1.3",
-    "name": "Artesunate (A) + Sulphadoxine - Pyrimethamine (B)",
+    "name": "Artesunate (A) Sulphadoxine Pyrimethamine (B)",
     "levels": [
       "P",
       "S",
@@ -3303,7 +3437,7 @@
   },
   {
     "serial": "6.10.2.1",
-    "name": "Doxycycline#",
+    "name": "Doxycycline #",
     "levels": [
       "P",
       "S",
@@ -3312,7 +3446,7 @@
     "dosage_forms": [
       "Capsule 100 mg",
       "Oral liquid 50 mg/ 5mL",
-      "#for prophylaxis of P. vivax"
+      "# for prophylaxis of P. vivax"
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
@@ -3323,13 +3457,13 @@
   },
   {
     "serial": "6.10.2.2",
-    "name": "Mefloquine#",
+    "name": "Mefloquine #",
     "levels": [
       "T"
     ],
     "dosage_forms": [
       "Tablet 250 mg",
-      "#Only for use as chemoprophylaxis for long",
+      "# Only for use as chemoprophylaxis for long",
       "term travellers like military and travel",
       "troops, travelling from low endemic to high",
       "endemic area."
@@ -3359,12 +3493,12 @@
   },
   {
     "serial": "7.1.2",
-    "name": "6-Mercaptopurine T",
+    "name": "6-Mercaptopurine",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg"
+      "Tablet 50 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -3391,7 +3525,7 @@
   },
   {
     "serial": "7.1.4",
-    "name": "All-trans retinoicacid",
+    "name": "All-trans retinoic acid",
     "levels": [
       "T"
     ],
@@ -3423,7 +3557,7 @@
   },
   {
     "serial": "7.1.6",
-    "name": "Bendamustinehydrochloride",
+    "name": "Bendamustine hydrochloride",
     "levels": [
       "T"
     ],
@@ -3472,12 +3606,12 @@
   },
   {
     "serial": "7.1.9",
-    "name": "Calcium folinate T",
+    "name": "Calcium folinate",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 15 mg",
+      "Tablet 15 mg",
       "Injection 3 mg/mL"
     ],
     "section_no": "7",
@@ -3489,12 +3623,12 @@
   },
   {
     "serial": "7.1.10",
-    "name": "Capecitabine T",
+    "name": "Capecitabine",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 500 mg"
+      "Tablet 500 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -3521,12 +3655,12 @@
   },
   {
     "serial": "7.1.12",
-    "name": "Chlorambucil T",
+    "name": "Chlorambucil",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 2 mg",
+      "Tablet 2 mg",
       "Tablet 5 mg"
     ],
     "section_no": "7",
@@ -3554,12 +3688,12 @@
   },
   {
     "serial": "7.1.14",
-    "name": "Cyclophosphamide T",
+    "name": "Cyclophosphamide",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg",
+      "Tablet 50 mg",
       "Powder for Injection 500 mg"
     ],
     "section_no": "7",
@@ -3672,12 +3806,12 @@
   },
   {
     "serial": "7.1.21",
-    "name": "Gefitinib T",
+    "name": "Gefitinib",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 250 mg"
+      "Tablet 250 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -3738,12 +3872,12 @@
   },
   {
     "serial": "7.1.25",
-    "name": "Imatinib T",
+    "name": "Imatinib",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 100 mg",
+      "Tablet 100 mg",
       "Tablet 400 mg"
     ],
     "section_no": "7",
@@ -3755,7 +3889,7 @@
   },
   {
     "serial": "7.1.26",
-    "name": "Irinotecan HCltrihydrate",
+    "name": "Irinotecan HCl trihydrate",
     "levels": [
       "T"
     ],
@@ -3805,12 +3939,12 @@
   },
   {
     "serial": "7.1.29",
-    "name": "Melphalan T",
+    "name": "Melphalan",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 2 mg",
+      "Tablet 2 mg",
       "Tablet 5 mg"
     ],
     "section_no": "7",
@@ -3847,7 +3981,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Injection 5 mg/mL in 10 mL vialInjection 5",
+      "Injection 5 mg/mL in 10 mL vial Injection 5",
       "mg/mL in 20 mL vial"
     ],
     "section_no": "7",
@@ -3891,6 +4025,57 @@
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
+    "serial": "7.1.34",
+    "name": "Temozolomide",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Capsule 20 mg",
+      "Capsule 100 mg",
+      "Capsule 250 mg"
+    ],
+    "section_no": "7",
+    "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
+    "subsection": "7.1 - Antineoplastic medicines",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "7.1.35",
+    "name": "Thalidomide",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Capsule 50 mg",
+      "Capsule 100 mg"
+    ],
+    "section_no": "7",
+    "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
+    "subsection": "7.1 - Antineoplastic medicines",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "7.1.36",
+    "name": "Trastuzumab",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 440 mg/50 mL"
+    ],
+    "section_no": "7",
+    "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
+    "subsection": "7.1 - Antineoplastic medicines",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
     "serial": "7.1.37",
     "name": "Vinblastine",
     "levels": [
@@ -3924,12 +4109,12 @@
   },
   {
     "serial": "7.2.1",
-    "name": "Bicalutamide T",
+    "name": "Bicalutamide",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg"
+      "Tablet 50 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -3940,12 +4125,12 @@
   },
   {
     "serial": "7.2.2",
-    "name": "Letrozole T",
+    "name": "Letrozole",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 2.5 mg"
+      "Tablet 2.5 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -3995,13 +4180,30 @@
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
-    "serial": "7.3.1",
-    "name": "Azathioprine T",
+    "serial": "7.2.5",
+    "name": "Tamoxifen",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg"
+      "Tablet 10 mg",
+      "Tablet 20 mg"
+    ],
+    "section_no": "7",
+    "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
+    "subsection": "7.2 - Hormones and Anti-hormones used in Cancer Therapy",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "7.3.1",
+    "name": "Azathioprine",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 50 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -4032,13 +4234,31 @@
   },
   {
     "serial": "7.3.3",
-    "name": "Mycophenolate mofetil T",
+    "name": "Mycophenolate mofetil",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 250 mg",
+      "Tablet 250 mg",
       "Tablet 500 mg"
+    ],
+    "section_no": "7",
+    "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
+    "subsection": "7.3 - Immunosuppressive Medicines",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "7.3.4",
+    "name": "Tacrolimus",
+    "levels": [
+      "T"
+    ],
+    "dosage_forms": [
+      "Capsule 0.5 mg",
+      "Capsule 1 mg",
+      "Capsule 2 mg"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -4287,9 +4507,7 @@
       "Tablet 4 mg",
       "Tablet 8 mg",
       "Oral liquid 2 mg/5 mL (p)",
-      "Injection 2 mg/mL",
-      "Metoclopramide formulations are also listed in Section 17.2.2 -",
-      "Gastrointestinal Medicines Antiemetics"
+      "Injection 2 mg/mL"
     ],
     "section_no": "7",
     "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care",
@@ -4360,7 +4578,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Tablet equivalent to 60 mg ofelemental iron",
+      "Tablet equivalent to 60 mg of elemental iron",
       "Injection 50 mg/mL",
       "Injection 50 mg/mL"
     ],
@@ -4503,9 +4721,8 @@
   },
   {
     "serial": "8.2.3",
-    "name": "Phytomenadione(Vitamin K1 )",
+    "name": "Phytomenadione (Vitamin K",
     "levels": [
-      "P",
       "S",
       "T"
     ],
@@ -4612,8 +4829,9 @@
   },
   {
     "serial": "9.1.3",
-    "name": "Red blood cells/Packed RBCsS,",
+    "name": "Red blood cells/ Packed RBCs",
     "levels": [
+      "S",
       "T"
     ],
     "dosage_forms": [
@@ -4662,7 +4880,7 @@
   },
   {
     "serial": "9.3.1",
-    "name": "Coagulation factorIX",
+    "name": "Coagulation factor IX",
     "levels": [
       "S",
       "T"
@@ -4679,7 +4897,7 @@
   },
   {
     "serial": "9.3.2",
-    "name": "Coagulation factorVIII",
+    "name": "Coagulation factor VIII",
     "levels": [
       "S",
       "T"
@@ -4724,7 +4942,7 @@
       "Tablet 30 mg",
       "Tablet 60 mg",
       "Modified Release Tablet 180 mg",
-      "S, T Injection 5 mg/mL"
+      "Injection 5 mg/mL"
     ],
     "section_no": "10",
     "section_title": "Cardiovascular Medicines",
@@ -4743,7 +4961,7 @@
     ],
     "dosage_forms": [
       "Sublingual Tablet 0.5 mg",
-      "S,T Injection 5 mg/mL"
+      "Injection 5 mg/mL"
     ],
     "section_no": "10",
     "section_title": "Cardiovascular Medicines",
@@ -4784,7 +5002,7 @@
       "Tablet 50 mg",
       "Tablet 100 mg",
       "Modified Release Tablet 100 mg",
-      "S,T Injection 1 mg/mL"
+      "Injection 1 mg/mL"
     ],
     "section_no": "10",
     "section_title": "Cardiovascular Medicines",
@@ -4970,7 +5188,7 @@
     "dosage_forms": [
       "Tablet 50 mg",
       "Tablet 100 mg",
-      "P,S,T Injection 5 mg/mL"
+      "Injection 5 mg/mL"
     ],
     "section_no": "10",
     "section_title": "Cardiovascular Medicines",
@@ -5133,11 +5351,11 @@
       "T"
     ],
     "dosage_forms": [
-      "Conventional/Effervescent/Dispersible/",
-      "Enteric coatedTablets 150 mg",
-      "Conventional/Effervescent/Dispersible/",
-      "Enteric coatedTablets 325 mg",
-      "Enteric coated Tablet 75 mgEnteric",
+      "Conventional/Effervescent/ Dispersible/",
+      "Enteric coated Tablets 150 mg",
+      "Conventional/Effervescent/ Dispersible/",
+      "Enteric coated Tablets 325 mg",
+      "Enteric coated Tablet 75 mg Enteric",
       "coated Tablet 100 mg"
     ],
     "section_no": "10",
@@ -5468,8 +5686,7 @@
     ],
     "dosage_forms": [
       "Lotion 1 %",
-      "Cream 5 %",
-      "11.6 Miscellaneous"
+      "Cream 5 %"
     ],
     "section_no": "11",
     "section_title": "Dermatological Medicines (Topical)",
@@ -5480,7 +5697,7 @@
   },
   {
     "serial": "11.6.1",
-    "name": "Glycerin/glycerol (as mentioned in IP)",
+    "name": "Glycerin/glycerol mentioned in IP)",
     "levels": [
       "P",
       "S",
@@ -5491,7 +5708,7 @@
     ],
     "section_no": "11",
     "section_title": "Dermatological Medicines (Topical)",
-    "subsection": "11.5 - Scabicides and Pediculicides",
+    "subsection": "11.6 - Miscellaneous",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5616,6 +5833,40 @@
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
+    "serial": "13.1",
+    "name": "Haemodialysis fluid",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "As licensed"
+    ],
+    "section_no": "13",
+    "section_title": "Dialysis components (Haemodialysis and Peritoneal Dialysis)",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "13.2",
+    "name": "Peritoneal dialysis solution",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "As licensed"
+    ],
+    "section_no": "13",
+    "section_title": "Dialysis components (Haemodialysis and Peritoneal Dialysis)",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
     "serial": "14.1.1",
     "name": "Chlorhexidine",
     "levels": [
@@ -5628,14 +5879,14 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "14.1.2",
-    "name": "Ethyl alcohol(Denatured)",
+    "name": "Ethyl alcohol (Denatured)",
     "levels": [
       "P",
       "S",
@@ -5646,7 +5897,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5664,14 +5915,14 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "14.1.4",
-    "name": "Methylrosaniliniumchloride (Gentian Violet)",
+    "name": "Methylrosanilinium chloride (Gentian Violet)",
     "levels": [
       "P",
       "S",
@@ -5682,7 +5933,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5700,7 +5951,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5717,7 +5968,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": null,
+    "subsection": "14.1 - Antiseptics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5731,10 +5982,161 @@
       "T"
     ],
     "dosage_forms": [
-      "Crystals for topicalsolution"
+      "Crystals for topical solution"
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
+    "subsection": "14.1 - Antiseptics",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "15.1",
+    "name": "Furosemide",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 40 mg",
+      "Oral liquid 10 mg/mL",
+      "Injection 10 mg/ mL"
+    ],
+    "section_no": "15",
+    "section_title": "Diuretics",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "15.2",
+    "name": "Hydrochlorothiazide",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 25 mg",
+      "Tablet 50 mg"
+    ],
+    "section_no": "15",
+    "section_title": "Diuretics",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "15.3",
+    "name": "Mannitol",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 10 %",
+      "Injection 20 %"
+    ],
+    "section_no": "15",
+    "section_title": "Diuretics",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "15.4",
+    "name": "Spironolactone",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Tablet 25 mg",
+      "Tablet 50 mg"
+    ],
+    "section_no": "15",
+    "section_title": "Diuretics",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "16.1",
+    "name": "Budesonide",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Nasal Spray 50 mcg/dose",
+      "Nasal Spray 100 mcg/dose"
+    ],
+    "section_no": "16",
+    "section_title": "Ear, Nose and Throat Medicines",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "16.2",
+    "name": "Ciprofloxacin",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Drops 0.3 %"
+    ],
+    "section_no": "16",
+    "section_title": "Ear, Nose and Throat Medicines",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "16.3",
+    "name": "Clotrimazole",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Drops 1 %"
+    ],
+    "section_no": "16",
+    "section_title": "Ear, Nose and Throat Medicines",
+    "subsection": null,
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "16.4",
+    "name": "Xylometazoline",
+    "levels": [
+      "P",
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Nasal drops 0.05 %",
+      "Nasal drops 0.1 %"
+    ],
+    "section_no": "16",
+    "section_title": "Ear, Nose and Throat Medicines",
     "subsection": null,
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
@@ -5769,8 +6171,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Injection 40 mg",
-      "17.2 Antiemetics"
+      "Injection 40 mg"
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
@@ -5793,7 +6194,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5812,7 +6213,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5831,7 +6232,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5846,14 +6247,11 @@
     "dosage_forms": [
       "Tablet 400 mg",
       "Suppository 500 mg",
-      "Retention Enema",
-      "17.4 Antispasmodic medicines",
-      "Medicine",
-      "Level of"
+      "Retention Enema"
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5873,7 +6271,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5888,14 +6286,11 @@
     ],
     "dosage_forms": [
       "Tablet 100 mg",
-      "Injection 20 mg/ mL",
-      "17.5 Laxatives",
-      "Medicine",
-      "Level of"
+      "Injection 20 mg/ mL"
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.2 - Antiemetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5914,7 +6309,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.5 - Laxatives",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5932,7 +6327,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.5 - Laxatives",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5945,21 +6340,18 @@
       "T"
     ],
     "dosage_forms": [
-      "Oral Liquid 10 g/15 mL",
-      "17.6 Medicines used in diarrhea",
-      "Medicine",
-      "Level of"
+      "Oral Liquid 10 g/15 mL"
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.5 - Laxatives",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "17.6.1",
-    "name": "Oral rehydrationsalts",
+    "name": "Oral rehydration salts",
     "levels": [
       "P",
       "S",
@@ -5970,7 +6362,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.5 - Laxatives",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5984,14 +6376,11 @@
       "T"
     ],
     "dosage_forms": [
-      "Dispersible Tablet 20 mg",
-      "17.7 Other medicines",
-      "Medicine",
-      "Level of"
+      "Dispersible Tablet 20 mg"
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.5 - Laxatives",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6007,7 +6396,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.1 - Antiulcer Medicines",
+    "subsection": "17.7 - Other medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6069,6 +6458,23 @@
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
+    "serial": "18.1.4",
+    "name": "Methylprednisolone",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 40mg/mL"
+    ],
+    "section_no": "18",
+    "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
+    "subsection": "18.1 - Adrenal Hormones and Synthetic substitutes",
+    "has_footnote": true,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
     "serial": "18.1.5",
     "name": "Prednisolone",
     "levels": [
@@ -6079,8 +6485,7 @@
     "dosage_forms": [
       "Tablet 20 mg",
       "Oral liquid 5 mg/5 mL (p)",
-      "Oral liquid 15 mg/5 mL (p)",
-      "18.2 Contraceptives"
+      "Oral liquid 15 mg/5 mL (p)"
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
@@ -6098,7 +6503,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Tablet 0.03 mg (A) +Tablet 0.15 mg (B)"
+      "Tablet 0.03 mg (A) + Tablet 0.15 mg (B)"
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
@@ -6146,7 +6551,7 @@
   },
   {
     "serial": "18.2.2.1",
-    "name": "Hormone releasingIUD",
+    "name": "Hormone releasing IUD",
     "levels": [
       "T"
     ],
@@ -6155,7 +6560,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.2.2 - Intrauterine Devices",
+    "subsection": "18.2.1 - Hormonal Contraceptives",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6173,7 +6578,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.2.2 - Intrauterine Devices",
+    "subsection": "18.2.1 - Hormonal Contraceptives",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6346,12 +6751,12 @@
   },
   {
     "serial": "18.4.1",
-    "name": "Clomiphene citrate T",
+    "name": "Clomiphene citrate",
     "levels": [
       "T"
     ],
     "dosage_forms": [
-      "ablet 50 mg",
+      "Tablet 50 mg",
       "Tablet 100 mg"
     ],
     "section_no": "18",
@@ -6382,7 +6787,7 @@
   },
   {
     "serial": "18.5.1",
-    "name": "Medroxyprogesteroneacetate",
+    "name": "Medroxyprogesterone acetate",
     "levels": [
       "P",
       "S",
@@ -6395,7 +6800,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.5 - Progestogens",
+    "subsection": "18.4 - Ovulation Inducers",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6413,14 +6818,14 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.5 - Progestogens",
+    "subsection": "18.4 - Ovulation Inducers",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "18.6.1",
-    "name": "Carbimazole",
+    "name": "18.6-Thyroid and Antithyroid Medicines Carbimazole",
     "levels": [
       "P",
       "S",
@@ -6433,7 +6838,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.6 - Thyroid and Antithyroid Medicines",
+    "subsection": "18.4 - Ovulation Inducers",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6455,7 +6860,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.6 - Thyroid and Antithyroid Medicines",
+    "subsection": "18.4 - Ovulation Inducers",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6584,7 +6989,7 @@
   },
   {
     "serial": "19.2.7",
-    "name": "Snake VenomAntiserum",
+    "name": "Snake Venom Antiserum",
     "levels": [
       "P",
       "S",
@@ -6593,7 +6998,7 @@
     "dosage_forms": [
       "a) Soluble/ liquid polyvalent -",
       "As Licensed",
-      "b) Lyophilized polyvalent - AsLicensed"
+      "b) Lyophilized polyvalent - As Licensed"
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
@@ -6615,14 +7020,14 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "19.3.2",
-    "name": "DPT+ Hib+ HepB vaccine",
+    "name": "DPT+ Hib+ Hep B vaccine",
     "levels": [
       "P",
       "S",
@@ -6633,7 +7038,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6651,7 +7056,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6669,7 +7074,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6687,7 +7092,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6705,14 +7110,14 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "19.3.7",
-    "name": "Oral poliomyelitisvaccine",
+    "name": "Oral poliomyelitis vaccine",
     "levels": [
       "P",
       "S",
@@ -6723,7 +7128,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6741,7 +7146,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6759,7 +7164,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.3 - Vaccines",
+    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6778,6 +7183,59 @@
     "section_no": "19",
     "section_title": "Immunologicals",
     "subsection": "19.4 - For Specific Group of Individuals",
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "20.1",
+    "name": "Alprostadil",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Injection 0.5 mg/mL"
+    ],
+    "section_no": "20",
+    "section_title": "Medicines for Neonatal Care",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "20.2",
+    "name": "Caffeine",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Oral liquid 20 mg/mL",
+      "Injection 20 mg/mL"
+    ],
+    "section_no": "20",
+    "section_title": "Medicines for Neonatal Care",
+    "subsection": null,
+    "has_footnote": false,
+    "source_url": "https://www.nppa.gov.in/en/nlem2022",
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
+  },
+  {
+    "serial": "20.3",
+    "name": "Surfactant",
+    "levels": [
+      "S",
+      "T"
+    ],
+    "dosage_forms": [
+      "Suspension for intratracheal instillation (As",
+      "licensed)"
+    ],
+    "section_no": "20",
+    "section_title": "Medicines for Neonatal Care",
+    "subsection": null,
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6886,7 +7344,7 @@
     ],
     "section_no": "21",
     "section_title": "Ophthalmological Medicines",
-    "subsection": "21.3 - Local Anaesthetic",
+    "subsection": "21.2 - Antiinflammatory Medicine",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7041,7 +7499,7 @@
   },
   {
     "serial": "21.6.1",
-    "name": "Carboxymethylcellulose",
+    "name": "Carboxymethyl cellulose",
     "levels": [
       "P",
       "S",
@@ -7230,9 +7688,9 @@
     ],
     "dosage_forms": [
       "Injection 25 mg/mL",
-      "Medicine",
-      "Level of",
-      "Healthcare Dosage form(s) and strength(s)"
+      "Dosage form(",
+      "s)",
+      "and strength(s)"
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
@@ -7377,7 +7835,7 @@
       "Tablet 200 mg",
       "Tablet 300 mg",
       "Tablet 500 mg",
-      "Modified Release �",
+      "Modified Release –",
       "Tablet 300 mg",
       "Tablet 500 mg"
     ],
@@ -7400,7 +7858,7 @@
       "Tablet 100 mg",
       "Tablet 200 mg",
       "Tablet 400 mg",
-      "Modified Release �",
+      "Modified Release –",
       "Tablet 200 mg",
       "Tablet 400 mg",
       "Oral liquid 100 mg/5 mL (p)"
@@ -7427,7 +7885,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.3 - Medicines used in Generalized Anxiety and Sleep Disorders",
+    "subsection": "23.2.2 - Medicines used in Bipolar Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7446,7 +7904,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.3 - Medicines used in Generalized Anxiety and Sleep Disorders",
+    "subsection": "23.2.2 - Medicines used in Bipolar Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7511,7 +7969,7 @@
   },
   {
     "serial": "23.5.2",
-    "name": "Buprenorphine (A) + Naloxone (B)",
+    "name": "Buprenorphine (A) Naloxone (B)",
     "levels": [
       "P",
       "S",
@@ -7558,8 +8016,8 @@
       "T"
     ],
     "dosage_forms": [
-      "Inhalation (MDI/DPI) 100mcg/dose",
-      "Inhalation (MDI/DPI) 200mcg/dose",
+      "Inhalation (MDI/DPI) 100 mcg/dose",
+      "Inhalation (MDI/DPI) 200 mcg/dose",
       "Respirator solution for use in nebulizer 0.5",
       "mg/mL",
       "Respirator solution for use in",
@@ -7574,15 +8032,18 @@
   },
   {
     "serial": "24.1.2",
-    "name": "Inhalation (MDI/DPI) 100 mcg(A) + 6 mcg (B) Inhalation (MDI/DPI) 200 mcg(A) Budesonide (A) + Formoterol (B)",
+    "name": "Budesonide (A) + Formoterol (B)",
     "levels": [
       "P",
       "S",
       "T"
     ],
     "dosage_forms": [
+      "Inhalation (MDI/DPI) 100 mcg (A)",
       "+ 6 mcg (B)",
-      "Inhalation (MDI/DPI) 400 mcg(A)",
+      "Inhalation (MDI/DPI) 200 mcg (A)",
+      "+ 6 mcg (B)",
+      "Inhalation (MDI/DPI) 400 mcg (A)",
       "+ 6 mcg (B)"
     ],
     "section_no": "24",
@@ -7620,7 +8081,7 @@
       "T"
     ],
     "dosage_forms": [
-      "Inhalation (MDI/DPI) 20mcg/dose",
+      "Inhalation (MDI/DPI) 20 mcg/dose",
       "Respirator solution for use in nebulizer 250",
       "mcg/mL"
     ],
@@ -7663,7 +8124,7 @@
       "Tablet 2 mg",
       "Tablet 4 mg",
       "Oral liquid 2 mg/5 mL",
-      "Inhalation (MDI/DPI*) 100mcg/dose",
+      "Inhalation (MDI/DPI*) 100 mcg/dose",
       "Respirator Solution",
       "(Solution for Nebulizer 5 mg/mL)"
     ],
@@ -7684,9 +8145,7 @@
     ],
     "dosage_forms": [
       "Inhalation (MDI) 9 mcg/dose",
-      "Inhalation (DPI) 18 mcg/dose",
-      "MDI- Metered Dose Inhaler",
-      "DPI- Dry Powder Inhaler"
+      "Inhalation (DPI) 18 mcg/dose"
     ],
     "section_no": "24",
     "section_title": "Medicines acting on the Respiratory tract",
@@ -7736,7 +8195,7 @@
   },
   {
     "serial": "25.1.3",
-    "name": "Oral rehydrationsalts",
+    "name": "Oral rehydration salts",
     "levels": [
       "P",
       "S",
@@ -7762,7 +8221,7 @@
     ],
     "dosage_forms": [
       "Oral liquid 500 mg/5 mL",
-      "S,T Injection 150 mg/mL"
+      "Injection 150 mg/mL"
     ],
     "section_no": "25",
     "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances",
@@ -7817,7 +8276,7 @@
     ],
     "dosage_forms": [
       "Injection 0.9%",
-      "S,T Injection 3%"
+      "Injection 3%"
     ],
     "section_no": "25",
     "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances",
@@ -7846,7 +8305,7 @@
   },
   {
     "serial": "26.1",
-    "name": "Ascorbic acid(Vitamin C)",
+    "name": "Ascorbic acid (Vitamin C)",
     "levels": [
       "P",
       "S",
@@ -8135,7 +8594,7 @@
   },
   {
     "serial": "29.2",
-    "name": "Brucella Abortus (S19 strain) Vaccine, Live Freeze Dried All modified release formulations of same strength such as sustained release, controlled release, extended release, prolonged release etc. are included.",
+    "name": "Brucella Abortus (S19 strain) Vaccine, Live Freeze Dried",
     "levels": [],
     "dosage_forms": [],
     "section_no": "29",

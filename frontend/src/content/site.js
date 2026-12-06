@@ -2,7 +2,7 @@ export const DEFAULT_SITE_URL = 'https://india-nlem-2022-api.vercel.app';
 
 export const SITE_NAME = 'NLEM 2022 Essential Medicines API';
 export const SITE_SHORT = 'NLEM 2022';
-export const SITE_TAGLINE = '437 Schedule I Essential Medicines across P/S/T Levels';
+export const SITE_TAGLINE = '463 Schedule I Essential Medicines across P/S/T Levels';
 export const DISPLAY_UPDATED = '6 December 2026';
 
 export const ATTRIBUTION =

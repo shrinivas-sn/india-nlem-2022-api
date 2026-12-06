@@ -1,6 +1,6 @@
 # NLEM 2022 Essential Medicines API
 
-Keyless JSON REST API indexing all 437 Schedule I medicines across 29 therapeutic sections and P/S/T healthcare levels from India's National List of Essential Medicines 2022 (`S.O. 5249(E)`). Separate from `india-nppa-api` (DPCO ceiling prices in Rs).
+Keyless JSON REST API indexing all 463 Schedule I medicines across 29 therapeutic sections and P/S/T healthcare levels from India's National List of Essential Medicines 2022 (`S.O. 5249(E)`). Separate from `india-nppa-api` (DPCO ceiling prices in Rs).
 
 ## Endpoints
 

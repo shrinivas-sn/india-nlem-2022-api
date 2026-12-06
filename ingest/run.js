@@ -4,7 +4,7 @@ const https = require("node:https");
 const fs = require("node:fs");
 const path = require("node:path");
 const { execFileSync } = require("node:child_process");
-const { parseSchedule } = require("./parse.js");
+const { parseSchedule, parseScheduleXml } = require("./parse.js");
 
 const LANDING_URL = "https://www.nppa.gov.in/en/nlem2022";
 const FALLBACK_PDF_URL = "https://www.nppa.gov.in/storage/uploads/pdf/nlem-2022pdf-0cd1d2b28855bf30128875ab19fc5304.pdf";
@@ -32,8 +32,9 @@ function assertCountWithinDropLimit(prevCount, nextCount, label) {
   }
 }
 
-function buildDatasets(rawText, fetchedAt = new Date().toISOString()) {
-  const { sections, medicines } = parseSchedule(rawText);
+function buildDatasets(rawInput, fetchedAt = new Date().toISOString()) {
+  const isXml = String(rawInput || "").includes("<page number=");
+  const { sections, medicines } = isXml ? parseScheduleXml(rawInput) : parseSchedule(rawInput);
   return {
     sections,
     medicines,
@@ -75,15 +76,15 @@ async function run({ outDir = DATA_DIR, pdfPath = null } = {}) {
 
   let extracted;
   try {
-    extracted = execFileSync("pdftotext", ["-raw", rawPath, "-"], { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 });
+    extracted = execFileSync("pdftohtml", ["-xml", "-i", "-q", "-stdout", rawPath], {
+      encoding: "utf8",
+      maxBuffer: 25 * 1024 * 1024,
+    });
   } finally {
     if (tmpPath && fs.existsSync(tmpPath)) fs.unlinkSync(tmpPath);
   }
 
-  const lines = extracted.split(/\r?\n/);
-  const schedIdx = lines.findIndex((l, i) => i > 1000 && l.includes("SCHEDULE-I"));
-  const engText = (schedIdx >= 0 ? lines.slice(schedIdx) : lines).join("\n");
-  const next = buildDatasets(engText);
+  const next = buildDatasets(extracted);
 
   const metaPath = path.join(outDir, "meta.json");
   if (fs.existsSync(metaPath)) {
