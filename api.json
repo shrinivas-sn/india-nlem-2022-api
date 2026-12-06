@@ -1,0 +1,22 @@
+{
+  "manifest_version": 1,
+  "slug": "india-nlem-2022",
+  "name": "NLEM 2022 Essential Medicines API",
+  "one_liner": "Free, keyless REST API for India's National List of Essential Medicines (NLEM 2022, S.O. 5249(E)) across all therapeutic sections and P/S/T healthcare levels.",
+  "category": "Health",
+  "repo": null,
+  "source": {
+    "name": "National Pharmaceutical Pricing Authority (NPPA) — Gazette S.O. 5249(E)",
+    "url": "https://www.nppa.gov.in/en/nlem2022",
+    "license": "NIC / GoI Copyright Policy (nppa.gov.in/en/copyrightpolicy) + Gazette S.O. 5249(E)"
+  },
+  "not_provided": [
+    "DPCO ceiling prices in Rs (see india-nppa-api)",
+    "Private retail brand MRPs",
+    "Clinical prescribing advice"
+  ],
+  "stack": null,
+  "deploy": { "portal_url": null, "api_base_url": null, "health_path": null, "warmup_path": null },
+  "routes": [],
+  "submission": { "terms": [], "targets": [] }
+}
