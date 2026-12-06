@@ -17,5 +17,5 @@ Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). F
 <!-- identity:start -->
 ## Built by
 
-Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](/about).
+Built and maintained by [Shrinivas Nemagoudar](https://www.shrinivasn.com/) ([GitHub](https://github.com/shrinivas-sn)). Why this API exists, and how to report a bug, a data error or a feature request: [About page](https://india-nlem-2022-api.vercel.app/about).
 <!-- identity:end -->
