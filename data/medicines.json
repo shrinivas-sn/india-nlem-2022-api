@@ -156,7 +156,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.1 - General Anaesthetics and Oxygen",
+    "subsection": "1.2 - Local Anaesthetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -177,7 +177,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.1 - General Anaesthetics and Oxygen",
+    "subsection": "1.2 - Local Anaesthetics",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -198,7 +198,7 @@
     ],
     "section_no": "1",
     "section_title": "Medicines used in Anaesthesia",
-    "subsection": "1.1 - General Anaesthetics and Oxygen",
+    "subsection": "1.2 - Local Anaesthetics",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -577,7 +577,7 @@
     ],
     "section_no": "2",
     "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
-    "subsection": "2.3 - Medicines used to treat Gout",
+    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -596,7 +596,7 @@
     ],
     "section_no": "2",
     "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
-    "subsection": "2.3 - Medicines used to treat Gout",
+    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -616,7 +616,7 @@
     ],
     "section_no": "2",
     "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
-    "subsection": "2.3 - Medicines used to treat Gout",
+    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -633,7 +633,7 @@
     ],
     "section_no": "2",
     "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders",
-    "subsection": "2.3 - Medicines used to treat Gout",
+    "subsection": "2.4 - Disease Modifying Agents used in Rheumatoid Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -789,7 +789,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -807,7 +807,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -826,7 +826,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -843,7 +843,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -860,7 +860,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -879,7 +879,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -897,7 +897,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -915,7 +915,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -933,7 +933,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -952,7 +952,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -969,7 +969,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -986,7 +986,7 @@
     ],
     "section_no": "4",
     "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation",
-    "subsection": "4.1 - Nonspecific",
+    "subsection": "4.2 - Specific",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2074,7 +2074,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2.2 - Other Antibacterials",
+    "subsection": "6.3 - Antileprosy Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2093,7 +2093,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2.2 - Other Antibacterials",
+    "subsection": "6.3 - Antileprosy Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2112,7 +2112,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.2.2 - Other Antibacterials",
+    "subsection": "6.3 - Antileprosy Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2594,7 +2594,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.5 - Antifungal Medicines",
+    "subsection": "6.6.1 - Antiherpes Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2630,7 +2630,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2648,7 +2648,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2666,7 +2666,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2683,7 +2683,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2700,7 +2700,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2719,7 +2719,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2737,7 +2737,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2755,7 +2755,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2773,7 +2773,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2793,7 +2793,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.1 - Nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2811,7 +2811,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.2 - Non-nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2831,7 +2831,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.2 - Non-nucleoside Reverse Transcriptase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2848,7 +2848,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.3 - Integrase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2865,7 +2865,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.3 - Integrase Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2882,7 +2882,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.4 - Protease Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2899,7 +2899,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.4 - Protease Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2916,7 +2916,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.4 - Protease Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2938,7 +2938,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.4 - Protease Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2955,7 +2955,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.4 - Protease Inhibitors",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2973,7 +2973,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.5 - Medicines for treating Opportunistic Infections in People living with HIV",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -2991,7 +2991,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.5 - Medicines for treating Opportunistic Infections in People living with HIV",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3009,7 +3009,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.5 - Medicines for treating Opportunistic Infections in People living with HIV",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3027,7 +3027,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.5 - Medicines for treating Opportunistic Infections in People living with HIV",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3044,7 +3044,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.5 - Medicines for treating Opportunistic Infections in People living with HIV",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3062,7 +3062,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.7 - Medicines used in the Management of HIV",
+    "subsection": "6.7.6 - Additional Medicines for Syndromic Management of Sexually Transmitted Infections",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3210,7 +3210,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
+    "subsection": "6.9.2 - Antileishmaniasis Medicines",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3228,7 +3228,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
+    "subsection": "6.9.2 - Antileishmaniasis Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -3246,7 +3246,7 @@
     ],
     "section_no": "6",
     "section_title": "Anti-infective Medicines",
-    "subsection": "6.9.1 - Medicines for Amoebiasis and other Parasitic Infections",
+    "subsection": "6.9.2 - Antileishmaniasis Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5968,7 +5968,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": "14.1 - Antiseptics",
+    "subsection": "14.2 - Disinfectants",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -5986,7 +5986,7 @@
     ],
     "section_no": "14",
     "section_title": "Antiseptics and Disinfectants",
-    "subsection": "14.1 - Antiseptics",
+    "subsection": "14.2 - Disinfectants",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6251,7 +6251,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.2 - Antiemetics",
+    "subsection": "17.3 - Anti-inflammatory medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6271,7 +6271,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.2 - Antiemetics",
+    "subsection": "17.4 - Antispasmodic medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6290,7 +6290,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.2 - Antiemetics",
+    "subsection": "17.4 - Antispasmodic medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6362,7 +6362,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.5 - Laxatives",
+    "subsection": "17.6 - Medicines used in diarrhea",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6380,7 +6380,7 @@
     ],
     "section_no": "17",
     "section_title": "Gastrointestinal Medicines",
-    "subsection": "17.5 - Laxatives",
+    "subsection": "17.6 - Medicines used in diarrhea",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6560,7 +6560,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.2.1 - Hormonal Contraceptives",
+    "subsection": "18.2.2 - Intrauterine Devices",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6578,7 +6578,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.2.1 - Hormonal Contraceptives",
+    "subsection": "18.2.2 - Intrauterine Devices",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6800,7 +6800,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.4 - Ovulation Inducers",
+    "subsection": "18.5 - Progestogens",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6818,14 +6818,14 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.4 - Ovulation Inducers",
+    "subsection": "18.5 - Progestogens",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
   },
   {
     "serial": "18.6.1",
-    "name": "18.6-Thyroid and Antithyroid Medicines Carbimazole",
+    "name": "Carbimazole",
     "levels": [
       "P",
       "S",
@@ -6838,7 +6838,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.4 - Ovulation Inducers",
+    "subsection": "18.6 - Thyroid and Antithyroid Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -6860,7 +6860,7 @@
     ],
     "section_no": "18",
     "section_title": "Hormones, other Endocrine Medicines and Contraceptives",
-    "subsection": "18.4 - Ovulation Inducers",
+    "subsection": "18.6 - Thyroid and Antithyroid Medicines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7020,7 +7020,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7038,7 +7038,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7056,7 +7056,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7074,7 +7074,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7092,7 +7092,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7110,7 +7110,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7128,7 +7128,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7146,7 +7146,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7164,7 +7164,7 @@
     ],
     "section_no": "19",
     "section_title": "Immunologicals",
-    "subsection": "19.2 - Sera and Immunoglobulins (Liquid/ Lyophilized)",
+    "subsection": "19.3 - Vaccines",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7344,7 +7344,7 @@
     ],
     "section_no": "21",
     "section_title": "Ophthalmological Medicines",
-    "subsection": "21.2 - Antiinflammatory Medicine",
+    "subsection": "21.3 - Local Anaesthetic",
     "has_footnote": true,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7885,7 +7885,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.2.2 - Medicines used in Bipolar Disorders",
+    "subsection": "23.3 - Medicines used in Generalized Anxiety and Sleep Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7904,7 +7904,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.2.2 - Medicines used in Bipolar Disorders",
+    "subsection": "23.3 - Medicines used in Generalized Anxiety and Sleep Disorders",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7962,7 +7962,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.4 - Medicines used in Obsessive Compulsive Disorders and Panic attacks",
+    "subsection": "23.5 - Medicines used in Disorders due to Psychoactive substance abuse",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -7983,7 +7983,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.4 - Medicines used in Obsessive Compulsive Disorders and Panic attacks",
+    "subsection": "23.5 - Medicines used in Disorders due to Psychoactive substance abuse",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."
@@ -8002,7 +8002,7 @@
     ],
     "section_no": "23",
     "section_title": "Medicines used in treatment of Psychiatric Disorders",
-    "subsection": "23.4 - Medicines used in Obsessive Compulsive Disorders and Panic attacks",
+    "subsection": "23.5 - Medicines used in Disorders due to Psychoactive substance abuse",
     "has_footnote": false,
     "source_url": "https://www.nppa.gov.in/en/nlem2022",
     "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice."

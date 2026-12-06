@@ -326,10 +326,12 @@ function parseScheduleXml(xmlText) {
         readingSecTitle = false;
       }
 
-      if (!inFootnote && tk.left <= 115 && tk.bold) {
-        const subM = /^(?:Section\s+)?(\d+\.\d+(?:\.\d+)?)\s*(?:-\s*(.+))?$/i.exec(t);
-        if (subM && subM[2]) {
+      // Bold numbered headings end a footnote; some have no dash ("4.2 Specific") and 18.6 is centred.
+      if (tk.bold) {
+        const subM = /^(?:Section\s+)?(\d+\.\d+(?:\.\d+)?)\s*(?:-\s*|\s)([A-Za-z].*)$/i.exec(t);
+        if (subM && (tk.left <= 115 || /^\d+\.\d+(?:\.\d+)?\s*-/.test(t))) {
           flushActive();
+          inFootnote = false;
           currentSub = normaliseSpace(`${subM[1]} - ${subM[2]}`);
           const secNo = subM[1].split('.')[0];
           currentSection = ensureSection(secNo);

@@ -80,6 +80,15 @@ test('filtering by section, P/S/T level, dosage, sections list, meta, and CORS *
     assert.equal(sec1.status, 200);
     assert.ok(sec1.body.data.every((x) => x.section_no === '1'));
 
+    for (const offset of [0, 100, 200, 300, 400]) {
+      const page = await getJson(url, `/v1/medicines?limit=100&offset=${offset}`);
+      for (const m of page.body.data) {
+        if (m.subsection) assert.ok(m.serial.startsWith(`${m.subsection.split(' ')[0]}.`), `${m.serial} filed under ${m.subsection}`);
+      }
+    }
+    const antivenom = await getJson(url, '/v1/medicines/4.2.10');
+    assert.equal(antivenom.body.data.subsection, '4.2 - Specific');
+
     const sections = await getJson(url, '/v1/sections');
     assert.equal(sections.status, 200);
     assert.equal(sections.body.data.length, 29);
