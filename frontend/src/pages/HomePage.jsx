@@ -83,7 +83,10 @@ export default function HomePage() {
         </div>
 
         <div className="hero-actions">
-          <Link to="/playground" className="btn-primary">
+          <Link to="/nlem-2022-list" className="btn-primary">
+            NLEM 2022 medicine list
+          </Link>
+          <Link to="/playground" className="btn-secondary">
             Open Playground
           </Link>
           <Link to="/docs" className="btn-secondary">

@@ -15,6 +15,7 @@ test('SSR renders every public route and 404 without errors', async () => {
 
   for (const route of [
     '/',
+    '/nlem-2022-list',
     '/docs',
     '/playground',
     '/guides',
@@ -25,6 +26,9 @@ test('SSR renders every public route and 404 without errors', async () => {
     const html = render(route, 'https://india-nlem-2022-api.vercel.app');
     assert.ok(html.includes('<h1>'), `${route} missing <h1>`);
     assert.ok(html.includes('NLEM 2022 Essential Medicines API'), `${route} missing brand header`);
+    if (route === '/nlem-2022-list') {
+      assert.ok(html.includes('NLEM 2022 medicine list'), '/nlem-2022-list missing H1');
+    }
   }
 
   const notFound = render('/nonexistent-route', 'https://india-nlem-2022-api.vercel.app');

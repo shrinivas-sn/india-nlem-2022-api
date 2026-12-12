@@ -1,0 +1,7355 @@
+{
+  "meta": {
+    "attribution": "Data: National List of Essential Medicines 2022 (NPPA / Gazette S.O. 5249(E)). For reference only, not medical advice.",
+    "source": "National Pharmaceutical Pricing Authority (NPPA) — Gazette S.O. 5249(E)",
+    "fetched_at": "2026-12-06T16:58:14.405Z",
+    "counts": {
+      "sections": 29,
+      "medicines": 463,
+      "distinct_medicines": 389
+    }
+  },
+  "sections": [
+    {
+      "section_no": "1",
+      "medicine_count": 20
+    },
+    {
+      "section_no": "2",
+      "medicine_count": 14
+    },
+    {
+      "section_no": "3",
+      "medicine_count": 6
+    },
+    {
+      "section_no": "4",
+      "medicine_count": 13
+    },
+    {
+      "section_no": "5",
+      "medicine_count": 20
+    },
+    {
+      "section_no": "6",
+      "medicine_count": 108
+    },
+    {
+      "section_no": "7",
+      "medicine_count": 63
+    },
+    {
+      "section_no": "8",
+      "medicine_count": 13
+    },
+    {
+      "section_no": "9",
+      "medicine_count": 8
+    },
+    {
+      "section_no": "10",
+      "medicine_count": 30
+    },
+    {
+      "section_no": "11",
+      "medicine_count": 12
+    },
+    {
+      "section_no": "12",
+      "medicine_count": 7
+    },
+    {
+      "section_no": "13",
+      "medicine_count": 2
+    },
+    {
+      "section_no": "14",
+      "medicine_count": 7
+    },
+    {
+      "section_no": "15",
+      "medicine_count": 4
+    },
+    {
+      "section_no": "16",
+      "medicine_count": 4
+    },
+    {
+      "section_no": "17",
+      "medicine_count": 14
+    },
+    {
+      "section_no": "18",
+      "medicine_count": 25
+    },
+    {
+      "section_no": "19",
+      "medicine_count": 18
+    },
+    {
+      "section_no": "20",
+      "medicine_count": 3
+    },
+    {
+      "section_no": "21",
+      "medicine_count": 16
+    },
+    {
+      "section_no": "22",
+      "medicine_count": 7
+    },
+    {
+      "section_no": "23",
+      "medicine_count": 17
+    },
+    {
+      "section_no": "24",
+      "medicine_count": 7
+    },
+    {
+      "section_no": "25",
+      "medicine_count": 8
+    },
+    {
+      "section_no": "26",
+      "medicine_count": 8
+    },
+    {
+      "section_no": "27",
+      "medicine_count": 5
+    },
+    {
+      "section_no": "28",
+      "medicine_count": 2
+    },
+    {
+      "section_no": "29",
+      "medicine_count": 2
+    }
+  ],
+  "dosage_forms": [
+    "# Only for use as chemoprophylaxis for long",
+    "# for prophylaxis of P. vivax",
+    "(*Several strengths are available in market",
+    "(250 mg + 12.5 mg) (B)",
+    "(5 mcg/mL) (B)",
+    "(500 mg + 25 mg) (B)",
+    "(750 mg + 37.5 mg) (B)",
+    "(A) + 100 mcg/mL (B) (p)",
+    "(A) + 125 mg (B)",
+    "(A) + 250 mg (B)",
+    "(A) + 500 mcg (B)",
+    "(A) + 500 mg (B)",
+    "(B)/ 5 mL (p)",
+    "(Solution for Nebulizer 5 mg/mL)",
+    "(as trihydrate)",
+    "(including chewable tablets)",
+    "(p)",
+    "+",
+    "+ 0.1 mg (B)",
+    "+ 100 mg (B)",
+    "+ 200 mg (C)",
+    "+ 400 mcg (B)",
+    "+ 50 mg (C)",
+    "+ 6 mcg (B)",
+    "+ 600 mg (C)",
+    "0.5 mg (B)",
+    "1 Tablet 100 mg (A) + 1 Tablet",
+    "1 Tablet 150 mg (A) + 2 Tablet",
+    "1 Tablet 200 mg (A) + 2 Tablet",
+    "1 Tablet 25 mg (A) + 1 Tablet",
+    "1 Tablet 50 mg (A) + 1 Tablet",
+    "10 mg (B) (p)",
+    "112mcg. Therefore, it was considered to",
+    "40 mg (A) +",
+    "40 mg (B)/5 mL (p)",
+    "50 mg",
+    "50 mg/vial",
+    "As Licensed",
+    "As Licensed-as per the standards of Drugs",
+    "As licensed",
+    "As licensed for medical purpose",
+    "Capsule 0.5 mg",
+    "Capsule 1 mg",
+    "Capsule 10 mg",
+    "Capsule 100 mg",
+    "Capsule 125 mg",
+    "Capsule 150 mg",
+    "Capsule 150 mg (p)",
+    "Capsule 2 mg",
+    "Capsule 20 mg",
+    "Capsule 200 mg",
+    "Capsule 25 mg",
+    "Capsule 250 mg",
+    "Capsule 300 mg",
+    "Capsule 40 mg",
+    "Capsule 450 mg",
+    "Capsule 5 mg",
+    "Capsule 50 mg",
+    "Capsule 500 mg",
+    "Capsule 60 mg",
+    "Capsule 600 mg",
+    "Capsule 75 mg",
+    "Capsule/ Sachet (containing pellets/granules)",
+    "Capsule/Tablet 50000 IU (including",
+    "Chewable Tablet 400 mg",
+    "Chewable Tablet)",
+    "Combi pack (A+B)",
+    "Contains 52 mg of Levonorgestrel",
+    "Conventional/Effervescent/ Dispersible/",
+    "Cream 0.05 %",
+    "Cream 0.1 %",
+    "Cream 1 %",
+    "Cream 1%",
+    "Cream 2 %",
+    "Cream 5 %",
+    "Crystals for topical solution",
+    "Dispersible Tablet 20 mg",
+    "Dispersible Tablet 50 mg (p)",
+    "Dosage form(",
+    "Drops 0.005 %",
+    "Drops 0.25 %",
+    "Drops 0.3 %",
+    "Drops 0.3%",
+    "Drops 0.5 %",
+    "Drops 0.5%",
+    "Drops 1 %",
+    "Drops 1%",
+    "Drops 10 %",
+    "Drops 2 %",
+    "Drops 2%",
+    "Drops 4 %",
+    "Drops 5 %",
+    "Dry Syrup 125 mg (A) + 31.25",
+    "Dry Syrup 50 mg/5 mL (p)",
+    "Effervescent/ Dispersible/ Enteric coated",
+    "Enteric coated Tablet 75 mg Enteric",
+    "Enteric coated Tablets 150 mg",
+    "Enteric coated Tablets 325 mg",
+    "Eye Drops 0.5%",
+    "Eye drop 1 %",
+    "Gel 0.5 mg",
+    "Gel 2.5 % - 5 %",
+    "Granules (As licensed)",
+    "Granules/ Husk/ Powder",
+    "IU)",
+    "IU/mL",
+    "Inhalation (DPI) 18 mcg/dose",
+    "Inhalation (MDI) 9 mcg/dose",
+    "Inhalation (MDI/DPI) 100 mcg (A)",
+    "Inhalation (MDI/DPI) 100 mcg/dose",
+    "Inhalation (MDI/DPI) 20 mcg/dose",
+    "Inhalation (MDI/DPI) 200 mcg (A)",
+    "Inhalation (MDI/DPI) 200 mcg/dose",
+    "Inhalation (MDI/DPI) 400 mcg (A)",
+    "Inhalation (MDI/DPI*) 100 mcg/dose",
+    "Injection",
+    "Injection (Long acting) 25 mg",
+    "Injection (Long acting) 37.5 mg",
+    "Injection (as per IP)",
+    "Injection 0.2 mg/mL",
+    "Injection 0.25 %",
+    "Injection 0.25 mg/mL",
+    "Injection 0.4 mg/mL",
+    "Injection 0.5 %",
+    "Injection 0.5 % with 7.5 % glucose",
+    "Injection 0.5 mg/mL",
+    "Injection 0.6 mg/mL",
+    "Injection 0.9%",
+    "Injection 1 %",
+    "Injection 1 mg/mL",
+    "Injection 1% (A) + 1:200000",
+    "Injection 10 %",
+    "Injection 10 IU/mL",
+    "Injection 10 mg/ mL",
+    "Injection 10 mg/mL",
+    "Injection 100 IU/mL",
+    "Injection 100 mg/16.7 mL",
+    "Injection 100 mg/mL",
+    "Injection 100 mg/vial",
+    "Injection 1000 IU/mL",
+    "Injection 1000 mg",
+    "Injection 1000 mg/vial",
+    "Injection 10000 IU",
+    "Injection 10000 IU/mL",
+    "Injection 10000 KU",
+    "Injection 12 lac units Powder for injection 24",
+    "Injection 140 to 350 mg iodine/mL",
+    "Injection 15 mg/mL",
+    "Injection 15,00,000 IU",
+    "Injection 150 mg /mL",
+    "Injection 150 mg/ mL",
+    "Injection 150 mg/mL",
+    "Injection 1500 mg",
+    "Injection 1mg/ mL",
+    "Injection 1mg/mL",
+    "Injection 2 %",
+    "Injection 2 mg/ mL",
+    "Injection 2 mg/mL",
+    "Injection 2%",
+    "Injection 2% (A) + 1:200000",
+    "Injection 2.5 mg/ mL",
+    "Injection 20 %",
+    "Injection 20 mg/ mL",
+    "Injection 20 mg/2 mL",
+    "Injection 20 mg/mL",
+    "Injection 200 mg / 100 mL",
+    "Injection 200 mg/ 100 mL",
+    "Injection 200 mg/mL",
+    "Injection 2000 IU",
+    "Injection 2000 IU/mL",
+    "Injection 2000 mg",
+    "Injection 22.75 mg/mL",
+    "Injection 25 %",
+    "Injection 25 mg/ vial",
+    "Injection 25 mg/mL",
+    "Injection 250 mg",
+    "Injection 250 mg/ 5 mL",
+    "Injection 250 mg/mL",
+    "Injection 3 mg/mL",
+    "Injection 3%",
+    "Injection 30 mg/5 mL",
+    "Injection 30 mg/mL",
+    "Injection 30 mg/vial",
+    "Injection 300 mcg",
+    "Injection 300 mg/mL",
+    "Injection 375 mg/mL",
+    "Injection 4 mg/mL",
+    "Injection 40 IU/mL",
+    "Injection 40 mg",
+    "Injection 40 mg/ 0.4 mL",
+    "Injection 40 mg/mL",
+    "Injection 40 mg/vial",
+    "Injection 40mg/mL",
+    "Injection 440 mg/50 mL",
+    "Injection 5 %",
+    "Injection 5 % with 7.5 % glucose",
+    "Injection 5 IU/mL",
+    "Injection 5 mg/mL",
+    "Injection 5 mg/mL in 10 mL vial Injection 5",
+    "Injection 5% (A) + 0.9 % (B)",
+    "Injection 50 %",
+    "Injection 50 mcg/mL",
+    "Injection 50 mg",
+    "Injection 50 mg/mL",
+    "Injection 50 mg/vial",
+    "Injection 500 mg",
+    "Injection 500 mg/100 mL",
+    "Injection 500 mg/mL",
+    "Injection 500 mg/vial",
+    "Injection 5000 IU",
+    "Injection 5000 IU/mL",
+    "Injection 529 mg/mL",
+    "Injection 60 % w/v",
+    "Injection 60 mg/ 0.6 mL",
+    "Injection 750,000 IU",
+    "Injection 76 % w/v",
+    "Liquid for inhalation",
+    "Lotion (As per IP)",
+    "Lotion 1 %",
+    "Lyophilized polyvalent - As licensed",
+    "Modified Release Tablet 100 mg",
+    "Modified Release Tablet 180 mg",
+    "Modified Release Tablet 30 mg",
+    "Modified Release Tablet 300 mg",
+    "Modified Release Tablet 750 mg",
+    "Modified Release –",
+    "Modified release Tablet 1000 mg",
+    "Nasal Spray 0.5 mg/actuation",
+    "Nasal Spray 0.5mg",
+    "Nasal Spray 1.25 mg",
+    "Nasal Spray 1.25 mg/actuation Injection 1",
+    "Nasal Spray 100 mcg/dose",
+    "Nasal Spray 50 mcg/dose",
+    "Nasal drops 0.05 %",
+    "Nasal drops 0.1 %",
+    "Ointment 0.3%",
+    "Ointment 1 %",
+    "Ointment 1%",
+    "Ointment 2%",
+    "Ointment 3%",
+    "Ointment 3-6 %",
+    "Ophthalmic Strips",
+    "Oral Dosage forms 2 mg",
+    "Oral Dosage forms 4 mg",
+    "Oral Liquid 1 Lac IU/mL (p)",
+    "Oral Liquid 1 mg/mL",
+    "Oral Liquid 10 g/15 mL",
+    "Oral Liquid 125 mg/5 mL (p)",
+    "Oral Liquid 125 mg/5mL (p)",
+    "Oral Liquid 2 mg/5 mL (p)",
+    "Oral Liquid 250 mg/5 mL (p)",
+    "Oral Liquid 250 mg/5mL (p)",
+    "Oral Liquid 50 mg/5 mL (p)",
+    "Oral Liquid 80 mg (A) + 20 mg (B) /mL (p)",
+    "Oral Liquid 95% w/v",
+    "Oral Solution 10 mg/5mL",
+    "Oral liquid 0.05 mg/mL",
+    "Oral liquid 0.05 mg/mL (p)",
+    "Oral liquid 0.5 mg/5 mL (p)",
+    "Oral liquid 1 mg/mL",
+    "Oral liquid 10 g/15 mL",
+    "Oral liquid 10 mg/mL",
+    "Oral liquid 100 mg/ 5 mL (p)",
+    "Oral liquid 100 mg/5 mL (p)",
+    "Oral liquid 100 mg/mL (p)",
+    "Oral liquid 100000 IU/mL Injection 50000",
+    "Oral liquid 120 mg/5 mL (p)",
+    "Oral liquid 120 mg/5mL (p)",
+    "Oral liquid 125 mg/ 5 mL (p)",
+    "Oral liquid 125 mg/5 mL (p)",
+    "Oral liquid 15 mg/5 mL (p)",
+    "Oral liquid 2 mg/5 mL",
+    "Oral liquid 2 mg/5 mL (p)",
+    "Oral liquid 20 mg elemental iron",
+    "Oral liquid 20 mg/5 mL (p)",
+    "Oral liquid 20 mg/mL",
+    "Oral liquid 200 mg (A) + 28.5 mg (B)/5 mL",
+    "Oral liquid 200 mg (A) + 40 mg (B)/5 mL",
+    "Oral liquid 200 mg/5 mL (p)",
+    "Oral liquid 25 mg/5 mL (p)",
+    "Oral liquid 250 mg/ 5 mL (p)",
+    "Oral liquid 250 mg/5 mL (p)",
+    "Oral liquid 30 mg/5 mL (p)",
+    "Oral liquid 400 mg/5 mL (p)",
+    "Oral liquid 5 mg/5 mL (p)",
+    "Oral liquid 50 mg/ 5 mL (p)",
+    "Oral liquid 50 mg/ 5mL",
+    "Oral liquid 50 mg/5 mL",
+    "Oral liquid 50 mg/5 mL (p)",
+    "Oral liquid 500 mg/5 mL",
+    "Pessary 1 Lac IU",
+    "Pessary 100 mg",
+    "Powder (as licensed)",
+    "Powder for Injection 0.5 mg",
+    "Powder for Injection 1 g (A) + 200 mg (B)",
+    "Powder for Injection 100 mg",
+    "Powder for Injection 1000 mg",
+    "Powder for Injection 1000 mg Powder for",
+    "Powder for Injection 120 mg",
+    "Powder for Injection 15 units",
+    "Powder for Injection 2 mg",
+    "Powder for Injection 20 mg",
+    "Powder for Injection 200 mg",
+    "Powder for Injection 200 mg Powder for",
+    "Powder for Injection 2000 mg",
+    "Powder for Injection 250 IU",
+    "Powder for Injection 250 mg",
+    "Powder for Injection 250 mg Powder for",
+    "Powder for Injection 3 mg",
+    "Powder for Injection 4 mg",
+    "Powder for Injection 4000 mg",
+    "Powder for Injection 500 IU",
+    "Powder for Injection 500 mg",
+    "Powder for Injection 500 mg (A)",
+    "Powder for Injection 500 mg (as trihydrate)",
+    "Powder for Injection 500 mg Powder for",
+    "Powder for Injection 5000 KU Powder for",
+    "Powder for Injection 6 lac units Powder for",
+    "Powder for Injection 60 mg",
+    "Powder for Injection 600 IU",
+    "Powder for Injection 750 mg",
+    "Powder for Injection 80 mg",
+    "Powder for injection 0.5 g",
+    "Powder for injection 1 g",
+    "Powder for injection 10 mg",
+    "Powder for injection 1000 mg",
+    "Powder for injection 1000 mg (=1 million",
+    "Powder for injection 11.25 mg",
+    "Powder for injection 22.5 mg",
+    "Powder for injection 3.75 mg",
+    "Powder for injection 4 mg",
+    "Powder for injection 5 lac units Powder for",
+    "Powder for injection 500 mg",
+    "Powder for oral liquid 20 mg",
+    "Powder for oral solution 50 mg / mL",
+    "Power for Injection 100 mg",
+    "Respirator Solution",
+    "Respirator solution for use in",
+    "Respirator solution for use in nebulizer 0.5",
+    "Respirator solution for use in nebulizer 250",
+    "Retention Enema",
+    "Rules, 1945",
+    "Sachet 200 mg",
+    "Solid oral dosage form 1000 IU Solid oral",
+    "Soluble/ liquid polyvalent - As licensed",
+    "Solution 1 % (A) + 3 % (B)",
+    "Solution 20 %",
+    "Solution 4 % to 10 %",
+    "Solution 5% (Concentrate)",
+    "Solution 6 %",
+    "Solution 70%",
+    "Solution for injection 20 mg/ mL",
+    "Sublingual Tablet 0.5 mg",
+    "Suppository 170 mg",
+    "Suppository 5 mg",
+    "Suppository 500 mg",
+    "Suppository 80 mg",
+    "Suspension for intratracheal instillation (As",
+    "Tablet (Sub-lingual) 0.4 mg",
+    "Tablet (Sub-lingual) 0.4 mg (A)",
+    "Tablet (Sub-lingual) 2 mg (A) +",
+    "Tablet 0.03 mg (A) + Tablet 0.15 mg (B)",
+    "Tablet 0.1 mg",
+    "Tablet 0.125 mg",
+    "Tablet 0.25 mg",
+    "Tablet 0.5 mg",
+    "Tablet 0.75 mg",
+    "Tablet 1 mg",
+    "Tablet 1.5 mg",
+    "Tablet 10 mg",
+    "Tablet 100 mcg",
+    "Tablet 100 mg",
+    "Tablet 100 mg (A) + 10 mg (B)",
+    "Tablet 100 mg (A) + 25 mg (B)",
+    "Tablet 100 mg elemental iron",
+    "Tablet 1000 mg",
+    "Tablet 110 mg",
+    "Tablet 12 mg",
+    "Tablet 12.5 mcg to 150 mcg*",
+    "Tablet 12.5 mg",
+    "Tablet 125 mg",
+    "Tablet 1250 mg (equivalent to elemental",
+    "Tablet 15 mg",
+    "Tablet 150 mg",
+    "Tablet 1500 mg",
+    "Tablet 2 mg",
+    "Tablet 2.5 mg",
+    "Tablet 20 mg",
+    "Tablet 20 mg (A) + 120 mg (B)",
+    "Tablet 200 mcg",
+    "Tablet 200 mg",
+    "Tablet 200 mg (A) + 50 mg (B)",
+    "Tablet 200 mg (p)",
+    "Tablet 25 mg",
+    "Tablet 25 mg (p)",
+    "Tablet 250 mg",
+    "Tablet 250 mg (A) + 25 mg (B)",
+    "Tablet 3 mg",
+    "Tablet 30 mg",
+    "Tablet 300 mg",
+    "Tablet 300 mg (A) + 150 mg (B)",
+    "Tablet 300 mg (A) + 300 mg (B)",
+    "Tablet 300 mg (A) + Tablet 100 mg (B)",
+    "Tablet 300 mg to 500 mg",
+    "Tablet 375 mg",
+    "Tablet 4 mg",
+    "Tablet 40 mg",
+    "Tablet 40 mg (A) + 240 mg (B)",
+    "Tablet 400 mg",
+    "Tablet 400 mg (A) + 80 mg (B)",
+    "Tablet 400 mg (A) + 80 mg (B) Tablet 800",
+    "Tablet 45 mg elemental iron (A)",
+    "Tablet 450 mg",
+    "Tablet 5 mg",
+    "Tablet 50 mg",
+    "Tablet 500 mg",
+    "Tablet 500 mg (A) + 125 mg (B)",
+    "Tablet 6 mg",
+    "Tablet 60 mg",
+    "Tablet 60 mg (A) + 30 mg (B) (p)",
+    "Tablet 60 mg (A) + 30 mg (B) + 50 mg (C)",
+    "Tablet 60 mg (p)",
+    "Tablet 600 mg",
+    "Tablet 600 mg (A) + 300 mg (B)",
+    "Tablet 600 mg (A) + Tablet 100 mg (B)",
+    "Tablet 625 mg (equivalent to elemental",
+    "Tablet 650 mg",
+    "Tablet 7.5 mg",
+    "Tablet 75 mg",
+    "Tablet 750 mg",
+    "Tablet 8 mg",
+    "Tablet 80 mg",
+    "Tablet 80 mg (A) + 480 mg (B)",
+    "Tablet 800 mg",
+    "Tablet 800 mg (A) + 160 mg (B)",
+    "Tablet equivalent to 60 mg of elemental iron",
+    "Tablet/Capsule 450 mg",
+    "Topical",
+    "Topical forms 2-5 %",
+    "Topical preparation 0.25% to 2%",
+    "a) Amphotericin B (conventional) -",
+    "a) Amphotericin B (conventional)- Injection",
+    "a) Soluble/ liquid polyvalent -",
+    "and strength(s)",
+    "b) Lipid Amphotericin B -",
+    "b) Lipid Amphotericin B-",
+    "b) Lyophilized polyvalent - As Licensed",
+    "c) Liposomal Amphotericin B - Injection",
+    "c) Liposomal Amphotericin B- Injection 50",
+    "calcium 250 mg)",
+    "calcium 500 mg)",
+    "coated Tablet 100 mg",
+    "dosage form 60000 IU Oral liquid 400",
+    "endemic area.",
+    "give a range of available strengths)",
+    "injection 10 lac units",
+    "lac units",
+    "licensed)",
+    "mcg/mL",
+    "mg",
+    "mg (A) + 160 mg (B) Oral liquid 200 mg (A)",
+    "mg/mL",
+    "mg/mL in 20 mL vial",
+    "nebulizer 1 mg/mL",
+    "s)",
+    "such as 12.5,25,50,62.5, 75, 88,100,",
+    "term travellers like military and travel",
+    "troops, travelling from low endemic to high"
+  ],
+  "medicines": [
+    {
+      "serial": "1.1.1",
+      "name": "Halothane",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Liquid for inhalation"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.2",
+      "name": "Isoflurane",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Liquid for inhalation"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.3",
+      "name": "Ketamine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.4",
+      "name": "Nitrous oxide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed for medical purpose"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.5",
+      "name": "Oxygen",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed for medical purpose"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.6",
+      "name": "Propofol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.7",
+      "name": "Sevoflurane",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Liquid for inhalation"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.1.8",
+      "name": "Thiopentone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 0.5 g",
+        "Powder for injection 1 g"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.2.1",
+      "name": "Bupivacaine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.25 %",
+        "Injection 0.5 %",
+        "Injection 0.5 % with 7.5 % glucose"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.2.2",
+      "name": "Lignocaine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Topical forms 2-5 %",
+        "Injection 1 %",
+        "Injection 2 %",
+        "Injection 5 % with 7.5 % glucose"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.2.3",
+      "name": "Lignocaine (A) + Adrenaline (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1% (A) + 1:200000",
+        "(5 mcg/mL) (B)",
+        "Injection 2% (A) + 1:200000",
+        "(5 mcg/mL) (B)"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.3.1",
+      "name": "Atropine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.6 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.3.2",
+      "name": "Glycopyrrolate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.2 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.3.3",
+      "name": "Midazolam",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 7.5 mg",
+        "Nasal Spray 0.5mg",
+        "Nasal Spray 1.25 mg",
+        "Injection 1 mg/mL",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.3.4",
+      "name": "Morphine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL",
+        "Injection 15 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.4.1",
+      "name": "Atracurium",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.4.2",
+      "name": "Baclofen",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.4.3",
+      "name": "Neostigmine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 15 mg",
+        "Injection 0.5 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.4.4",
+      "name": "Succinylcholine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "1.4.5",
+      "name": "Vecuronium",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 4 mg",
+        "Powder for injection 10 mg"
+      ],
+      "section_no": "1",
+      "section_title": "Medicines used in Anaesthesia"
+    },
+    {
+      "serial": "2.1.1",
+      "name": "Acetylsalicylic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg to 500 mg",
+        "Effervescent/ Dispersible/ Enteric coated",
+        "Tablet 300 mg to 500 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.1.2",
+      "name": "Diclofenac",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Injection 25 mg/mL"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.1.3",
+      "name": "Ibuprofen",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.1.4",
+      "name": "Mefenamic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.1.5",
+      "name": "Paracetamol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 650 mg",
+        "Oral liquid 120 mg/5 mL (p)",
+        "Oral Liquid 125 mg/5 mL (p)",
+        "Oral Liquid 250 mg/5 mL (p)",
+        "Injection 150 mg/ mL",
+        "Suppository 80 mg",
+        "Suppository 170 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.2.1",
+      "name": "Fentanyl",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 50 mcg/mL"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.2.2",
+      "name": "Morphine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Injection 10 mg/mL",
+        "Injection 15 mg/mL"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.2.3",
+      "name": "Tramadol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Capsule 100 mg",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.3.1",
+      "name": "Allopurinol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 300 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.3.2",
+      "name": "Colchicine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.4.1",
+      "name": "Azathioprine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg (p)",
+        "Tablet 50 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.4.2",
+      "name": "Hydroxychloroquine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.4.3",
+      "name": "Methotrexate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "2.4.4",
+      "name": "Sulfasalazine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg"
+      ],
+      "section_no": "2",
+      "section_title": "Analgesics, Antipyretics, Non-steroidal Anti-inflammatory Drugs (NSAIDs), Medicines used to treat Gout and Disease Modifying Agents used in Rheumatoid Disorders"
+    },
+    {
+      "serial": "3.1",
+      "name": "Adrenaline",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "3.2",
+      "name": "Cetirizine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Oral liquid 5 mg/5 mL (p)"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "3.3",
+      "name": "Dexamethasone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Tablet 2 mg",
+        "Tablet 4 mg",
+        "Oral liquid 0.5 mg/5 mL (p)",
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "3.4",
+      "name": "Hydrocortisone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Powder for Injection 100 mg",
+        "Powder for Injection 200 mg"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "3.5",
+      "name": "Pheniramine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 22.75 mg/mL"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "3.6",
+      "name": "Prednisolone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Oral liquid 5 mg/5 mL (p)",
+        "Oral liquid 15 mg/5 mL (p)"
+      ],
+      "section_no": "3",
+      "section_title": "Antiallergics and Medicines used in Anaphylaxis"
+    },
+    {
+      "serial": "4.1.1",
+      "name": "Activated Charcoal",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder (as licensed)"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.1",
+      "name": "Atropine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.6 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.2",
+      "name": "Calcium gluconate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.3",
+      "name": "D- Penicillamine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg (p)",
+        "Capsule 250 mg"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.4",
+      "name": "Desferrioxamine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 500 mg"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.5",
+      "name": "Methylthioninium chloride (Methylene blue)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.6",
+      "name": "N-acetylcysteine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Sachet 200 mg",
+        "Injection 200 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.7",
+      "name": "Naloxone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.4 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.8",
+      "name": "Neostigmine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.5 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.9",
+      "name": "Pralidoxime chloride (2- PAM)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 25 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.10",
+      "name": "Snake venom antiserum",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Soluble/ liquid polyvalent - As licensed",
+        "Lyophilized polyvalent - As licensed"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.11",
+      "name": "Sodium nitrite",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 30 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "4.2.12",
+      "name": "Sodium thiosulphate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 250 mg/mL"
+      ],
+      "section_no": "4",
+      "section_title": "Antidotes and Other Substances used in Management of Poisonings/Envenomation"
+    },
+    {
+      "serial": "5.1.1",
+      "name": "Carbamazepine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Modified Release –",
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.2",
+      "name": "Clobazam",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.3",
+      "name": "Diazepam",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral liquid 2 mg/5 mL (p)",
+        "Injection 5 mg/mL",
+        "Suppository 5 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.4",
+      "name": "Levetiracetam",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Tablet 750 mg",
+        "Modified Release Tablet 750 mg",
+        "Oral liquid 100 mg/mL (p)",
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.5",
+      "name": "Lorazepam",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1 mg",
+        "Tablet 2 mg",
+        "Injection 2 mg/mL",
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.6",
+      "name": "Magnesium sulphate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 500 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.7",
+      "name": "Midazolam",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 7.5 mg",
+        "Tablet 15 mg",
+        "Nasal Spray 0.5 mg/actuation",
+        "Nasal Spray 1.25 mg/actuation Injection 1",
+        "mg/mL",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.8",
+      "name": "Phenobarbitone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 30 mg",
+        "Tablet 60 mg",
+        "Oral liquid 20 mg/5 mL (p)",
+        "Injection 200 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.9",
+      "name": "Phenytoin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg",
+        "Tablet 300 mg",
+        "Modified Release Tablet 300 mg",
+        "Oral liquid 30 mg/5 mL (p)",
+        "Oral liquid 125 mg/5 mL (p)",
+        "Injection 25 mg/mL",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.1.10",
+      "name": "Sodium Valproate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Modified Release –",
+        "Tablet 300 mg",
+        "Tablet 500 mg",
+        "Oral liquid 200 mg/5 mL (p)",
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.1",
+      "name": "Acetylsalicylic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg to 500 mg",
+        "Effervescent/ Dispersible/ Enteric coated",
+        "Tablet 300 mg to 500 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.2",
+      "name": "Ibuprofen",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.3",
+      "name": "Paracetamol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 650 mg",
+        "Oral liquid 120 mg/5mL (p)",
+        "Oral Liquid 125 mg/5mL (p)",
+        "Oral Liquid 250 mg/5mL (p)"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.4",
+      "name": "Sumatriptan",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.1.1",
+      "name": "Amitriptyline",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 25 mg",
+        "Tablet 75 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.1.2",
+      "name": "Flunarizine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.2.1.3",
+      "name": "Propranolol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Tablet 40 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.3.1",
+      "name": "Levodopa (A) + Carbidopa (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg (A) + 10 mg (B)",
+        "Tablet 100 mg (A) + 25 mg (B)",
+        "Tablet 250 mg (A) + 25 mg (B)",
+        "Modified Release –",
+        "Tablet 100 mg (A) + 25 mg (B)",
+        "Tablet 200 mg (A) + 50 mg (B)"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.3.2",
+      "name": "Trihexyphenidyl",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "5.4.1",
+      "name": "Donepezil",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "5",
+      "section_title": "Medicines used in Neurological Disorders"
+    },
+    {
+      "serial": "6.1.1.1",
+      "name": "Albendazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Chewable Tablet 400 mg",
+        "Oral liquid 200 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.1.1.2",
+      "name": "Mebendazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.1.2.1",
+      "name": "Albendazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg",
+        "Chewable Tablet 400 mg",
+        "Oral liquid 200 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.1.2.2",
+      "name": "Diethylcarbamazine (DEC)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg",
+        "Oral liquid 120 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.1.2.3",
+      "name": "Ivermectin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 6 mg",
+        "Tablet 12 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.1.3.1",
+      "name": "Praziquantel",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 600 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.1",
+      "name": "Amoxicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 250 mg",
+        "Capsule 500 mg",
+        "Oral liquid 125 mg/5 mL (p)",
+        "Oral liquid 250 mg/5 mL (p)",
+        "Powder for Injection 250 mg",
+        "Powder for Injection 500 mg",
+        "Powder for injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.2",
+      "name": "Amoxicillin (A) + Clavulanic acid (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg (A) + 125 mg (B)",
+        "Oral liquid 200 mg (A) + 28.5 mg (B)/5 mL",
+        "(p)",
+        "Dry Syrup 125 mg (A) + 31.25",
+        "(B)/ 5 mL (p)",
+        "Powder for Injection 500 mg (A)",
+        "+ 100 mg (B)",
+        "Powder for Injection 1 g (A) + 200 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.3",
+      "name": "Ampicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 500 mg Powder for",
+        "Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.4",
+      "name": "Benzathine benzylpenicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 6 lac units Powder for",
+        "Injection 12 lac units Powder for injection 24",
+        "lac units"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.5",
+      "name": "Benzylpenicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 5 lac units Powder for",
+        "injection 10 lac units"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.6",
+      "name": "Cefadroxil",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 100 mg",
+        "Oral liquid 125 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.7",
+      "name": "Cefazolin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 500 mg",
+        "Powder for Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.8",
+      "name": "Cefixime",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 50 mg/5 mL (p)",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.9",
+      "name": "Cefotaxime",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 250 mg",
+        "Powder for Injection 500 mg",
+        "Powder for Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.10",
+      "name": "Ceftazidime",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 250 mg",
+        "Powder for Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.11",
+      "name": "Ceftriaxone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 250 mg",
+        "Powder for Injection 500 mg",
+        "Powder for Injection 1000 mg",
+        "Powder for Injection 2000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.12",
+      "name": "Cloxacillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 250 mg",
+        "Capsule 500 mg",
+        "Oral Liquid 125 mg/5 mL (p)",
+        "Powder for Injection 250 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.13",
+      "name": "Piperacillin (A) + Tazobactam (B)",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 1000 mg",
+        "(A) + 125 mg (B)",
+        "Powder for Injection 2000 mg",
+        "(A) + 250 mg (B)",
+        "Powder for Injection 4000 mg",
+        "(A) + 500 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.1.14",
+      "name": "Meropenem",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 500 mg (as trihydrate)",
+        "Powder for Injection 1000 mg",
+        "(as trihydrate)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.1",
+      "name": "Azithromycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Oral liquid 200 mg/5 mL (p)",
+        "Powder for Injection 500 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.2",
+      "name": "Cefuroxime",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Oral liquid 125 mg/ 5 mL (p)",
+        "Injection 1500 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.3",
+      "name": "Ciprofloxacin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Oral liquid 250 mg/ 5 mL (p)",
+        "Injection 200 mg/ 100 mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.4",
+      "name": "Clarithromycin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Oral liquid 125 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.5",
+      "name": "Clindamycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg",
+        "Capsule 300 mg",
+        "Injection 150 mg /mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.6",
+      "name": "Co-trimoxazole [Sulphamethoxazole (A) + Trimethoprim (B)]",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg (A) + 80 mg (B)",
+        "Tablet 800 mg (A) + 160 mg (B)",
+        "Oral liquid 200 mg (A) + 40 mg (B)/5 mL",
+        "(p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.7",
+      "name": "Doxycycline",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 100 mg",
+        "Dry Syrup 50 mg/5 mL (p)",
+        "Power for Injection 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.8",
+      "name": "Gentamicin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL",
+        "Injection 40 mg/mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.9",
+      "name": "Metronidazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 200 mg/5 mL (p)",
+        "Injection 500 mg/100 mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.10",
+      "name": "Nitrofurantoin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Oral liquid 25 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.11",
+      "name": "Phenoxymethyl penicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.12",
+      "name": "Procaine Benzylpenicillin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 1000 mg (=1 million",
+        "IU)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.2.2.13",
+      "name": "Vancomycin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 125 mg",
+        "Capsule 250 mg",
+        "Powder for Injection 250 mg",
+        "Powder for Injection 500 mg",
+        "Powder for Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.3.1",
+      "name": "Clofazimine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Capsule 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.3.2",
+      "name": "Dapsone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.3.3",
+      "name": "Rifampicin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg",
+        "Capsule 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.1",
+      "name": "Amikacin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 mg/mL",
+        "Injection 250 mg/mL",
+        "Injection 500 mg/mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.2",
+      "name": "Bedaquiline",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.3",
+      "name": "Clarithromycin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Tablet 750 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.4",
+      "name": "Clofazimine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Capsule 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.5",
+      "name": "Cycloserine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 125 mg",
+        "Capsule 250 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.6",
+      "name": "Delamanid",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.7",
+      "name": "Ethambutol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Tablet 600 mg",
+        "Tablet 800 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.8",
+      "name": "Ethionamide",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 125 mg",
+        "Tablet 250 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.9",
+      "name": "Isoniazid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 300 mg",
+        "Oral Liquid 50 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.10",
+      "name": "Levofloxacin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg",
+        "Tablet 750 mg",
+        "Tablet 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.11",
+      "name": "Linezolid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 600 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.12",
+      "name": "Moxifloxacin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.13",
+      "name": "Para- aminosalicylic acid",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Granules (As licensed)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.14",
+      "name": "Pyrazinamide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 750 mg",
+        "Tablet 1000 mg",
+        "Tablet 1500 mg",
+        "Oral liquid 250 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.15",
+      "name": "Rifampicin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg",
+        "Capsule 300 mg",
+        "Capsule 450 mg",
+        "Capsule 600 mg",
+        "Oral liquid 100 mg/ 5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.4.16",
+      "name": "Streptomycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 750 mg",
+        "Powder for Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.1",
+      "name": "Amphotericin B",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "a) Amphotericin B (conventional) -",
+        "Injection 50 mg/vial",
+        "b) Lipid Amphotericin B -",
+        "Injection 50 mg/vial",
+        "c) Liposomal Amphotericin B - Injection",
+        "50 mg/vial"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.2",
+      "name": "Clotrimazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Pessary 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.3",
+      "name": "Fluconazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg",
+        "Tablet 150 mg",
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 50 mg/ 5 mL (p)",
+        "Injection 200 mg / 100 mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.4",
+      "name": "Griseofulvin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 125 mg",
+        "Tablet 250 mg",
+        "Tablet 375 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.5",
+      "name": "Itraconazole",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 100 mg",
+        "Capsule 200 mg",
+        "Oral liquid 10 mg/mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.6",
+      "name": "Mupirocin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Ointment 2%"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.7",
+      "name": "Nystatin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Pessary 1 Lac IU",
+        "Oral Liquid 1 Lac IU/mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.5.8",
+      "name": "Terbinafine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 1%"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.6.1.1",
+      "name": "Acyclovir",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Tablet 800 mg",
+        "Powder for Injection 250 mg Powder for",
+        "Injection 500 mg",
+        "Oral liquid 400 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.6.2.1",
+      "name": "Valganciclovir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 450 mg",
+        "Powder for oral solution 50 mg / mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.1",
+      "name": "Abacavir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 60 mg (p)",
+        "Tablet 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.2",
+      "name": "Abacavir (A) + Lamivudine (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 60 mg (A) + 30 mg (B) (p)",
+        "Tablet 600 mg (A) + 300 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.3",
+      "name": "Lamivudine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 150 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.4",
+      "name": "Tenofovir Disproxil Fumarate (TDF)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.5",
+      "name": "Tenofovir Disproxil Fumarate (A) + Lamivudine (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg (A) + 300 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.6",
+      "name": "Tenofovir Disproxil Fumarate (A) + Lamivudine (B) + Dolutegravir (C)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg (A) + 300 mg (B)",
+        "+ 50 mg (C)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.7",
+      "name": "Tenofovir Disproxil Fumarate (A) + Lamivudine (B) + Efavirenz (C)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg (A) + 300 mg (B)",
+        "+ 600 mg (C)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.8",
+      "name": "Zidovudine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg",
+        "Oral liquid 50 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.9",
+      "name": "Zidovudine (A) + Lamivudine (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 60 mg (A) + 30 mg (B) (p)",
+        "Tablet 300 mg (A) + 150 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.1.10",
+      "name": "Zidovudine (A) + Lamivudine (B) + Nevirapine (C)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 60 mg (A) + 30 mg (B) + 50 mg (C)",
+        "(p)",
+        "Tablet 300 mg (A) + 150 mg (B)",
+        "+ 200 mg (C)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.2.1",
+      "name": "Efavirenz",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg (p)",
+        "Tablet 600 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.2.2",
+      "name": "Nevirapine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Dispersible Tablet 50 mg (p)",
+        "Oral liquid 50 mg/ 5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.3.1",
+      "name": "Dolutegravir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.3.2",
+      "name": "Raltegravir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.4.1",
+      "name": "Atazanavir (A) + Ritonavir (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg (A) + Tablet 100 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.4.2",
+      "name": "Darunavir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 600 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.4.3",
+      "name": "Darunavir (A) + Ritonavir (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 600 mg (A) + Tablet 100 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.4.4",
+      "name": "Lopinavir (A) + Ritonavir (B)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg (A) + 25 mg (B)",
+        "Tablet 200 mg (A) + 50 mg (B)",
+        "Oral Liquid 80 mg (A) + 20 mg (B) /mL (p)",
+        "Capsule/ Sachet (containing pellets/granules)",
+        "40 mg (A) +",
+        "10 mg (B) (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.4.5",
+      "name": "Ritonavir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.5.1",
+      "name": "Acyclovir",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 250 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.5.2",
+      "name": "Cefotaxime",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.5.3",
+      "name": "Clindamycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.5.4",
+      "name": "Clotrimazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Ointment 1 %"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.5.5",
+      "name": "Valganciclovir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet/Capsule 450 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.7.6.1",
+      "name": "Azithromycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1000 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.1",
+      "name": "Daclatasvir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 30 mg",
+        "Tablet 60 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.2",
+      "name": "Entecavir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Tablet 1 mg",
+        "Oral liquid 0.05 mg/mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.3",
+      "name": "Ribavirin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 200 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.4",
+      "name": "Sofosbuvir",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.5",
+      "name": "Tenofovir Alafenamide Fumarate (TAF)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.8.6",
+      "name": "Tenofovir Disproxil Fumarate (TDF)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.1.1",
+      "name": "Metronidazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Injection 500 mg/100 mL",
+        "Oral liquid 200 mg/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.2.1",
+      "name": "Amphotericin B",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "a) Amphotericin B (conventional)- Injection",
+        "50 mg",
+        "b) Lipid Amphotericin B-",
+        "Injection 50 mg",
+        "c) Liposomal Amphotericin B- Injection 50",
+        "mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.2.2",
+      "name": "Miltefosine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.2.3",
+      "name": "Paromomycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 375 mg/mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.3.1",
+      "name": "Clindamycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg",
+        "Capsule 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.9.3.2",
+      "name": "Co-trimoxazole [Sulphamethoxazole (A) + Trimethoprim (B)]",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg (A) + 80 mg (B) Tablet 800",
+        "mg (A) + 160 mg (B) Oral liquid 200 mg (A)",
+        "+",
+        "40 mg (B)/5 mL (p)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.1",
+      "name": "Artemether (A) Lumefantrine (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 20 mg (A) + 120 mg (B)",
+        "Tablet 40 mg (A) + 240 mg (B)",
+        "Tablet 80 mg (A) + 480 mg (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.2",
+      "name": "Artesunate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 60 mg",
+        "Powder for Injection 120 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.3",
+      "name": "Artesunate (A) Sulphadoxine Pyrimethamine (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Combi pack (A+B)",
+        "1 Tablet 25 mg (A) + 1 Tablet",
+        "(250 mg + 12.5 mg) (B)",
+        "1 Tablet 50 mg (A) + 1 Tablet",
+        "(500 mg + 25 mg) (B)",
+        "1 Tablet 100 mg (A) + 1 Tablet",
+        "(750 mg + 37.5 mg) (B)",
+        "1 Tablet 150 mg (A) + 2 Tablet",
+        "(500 mg + 25 mg) (B)",
+        "1 Tablet 200 mg (A) + 2 Tablet",
+        "(750 mg + 37.5 mg) (B)"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.4",
+      "name": "Chloroquine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 150 mg",
+        "Oral liquid 50 mg/5 mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.5",
+      "name": "Clindamycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 150 mg",
+        "Capsule 300 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.6",
+      "name": "Primaquine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 7.5 mg",
+        "Tablet 15 mg"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.1.7",
+      "name": "Quinine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg",
+        "Injection 300 mg/mL"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.2.1",
+      "name": "Doxycycline #",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 100 mg",
+        "Oral liquid 50 mg/ 5mL",
+        "# for prophylaxis of P. vivax"
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "6.10.2.2",
+      "name": "Mefloquine #",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "# Only for use as chemoprophylaxis for long",
+        "term travellers like military and travel",
+        "troops, travelling from low endemic to high",
+        "endemic area."
+      ],
+      "section_no": "6",
+      "section_title": "Anti-infective Medicines"
+    },
+    {
+      "serial": "7.1.1",
+      "name": "5-Fluorouracil",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 250 mg/ 5 mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.2",
+      "name": "6-Mercaptopurine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.3",
+      "name": "Actinomycin D",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 0.5 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.4",
+      "name": "All-trans retinoic acid",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 10 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.5",
+      "name": "Arsenic trioxide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1mg/ mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.6",
+      "name": "Bendamustine hydrochloride",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 25 mg/ vial",
+        "Injection 100 mg/vial"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.7",
+      "name": "Bleomycin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 15 units"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.8",
+      "name": "Bortezomib",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 2 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.9",
+      "name": "Calcium folinate",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 15 mg",
+        "Injection 3 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.10",
+      "name": "Capecitabine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.11",
+      "name": "Carboplatin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.12",
+      "name": "Chlorambucil",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.13",
+      "name": "Cisplatin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.14",
+      "name": "Cyclophosphamide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Powder for Injection 500 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.15",
+      "name": "Cytosine arabinoside",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 mg/vial",
+        "Injection 500 mg/vial",
+        "Injection 1000 mg/vial"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.16",
+      "name": "Dacarbazine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 200 mg",
+        "Powder for Injection 500 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.17",
+      "name": "Daunorubicin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.18",
+      "name": "Docetaxel",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 20 mg",
+        "Powder for Injection 80 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.19",
+      "name": "Doxorubicin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.20",
+      "name": "Etoposide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Injection 20 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.21",
+      "name": "Gefitinib",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.22",
+      "name": "Gemcitabine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 200 mg Powder for",
+        "Injection 1000 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.23",
+      "name": "Hydroxyurea",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 500 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.24",
+      "name": "Ifosfamide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 1000 mg Powder for",
+        "Injection 2000 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.25",
+      "name": "Imatinib",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 400 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.26",
+      "name": "Irinotecan HCl trihydrate",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution for injection 20 mg/ mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.27",
+      "name": "L-Asparaginase",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 5000 KU Powder for",
+        "Injection 10000 KU"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.28",
+      "name": "Lenalidomide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 5 mg",
+        "Capsule 25 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.29",
+      "name": "Melphalan",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.30",
+      "name": "Methotrexate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.31",
+      "name": "Oxaliplatin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 5 mg/mL in 10 mL vial Injection 5",
+        "mg/mL in 20 mL vial"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.32",
+      "name": "Paclitaxel",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 30 mg/5 mL",
+        "Injection 100 mg/16.7 mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.33",
+      "name": "Rituximab",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.34",
+      "name": "Temozolomide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 20 mg",
+        "Capsule 100 mg",
+        "Capsule 250 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.35",
+      "name": "Thalidomide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Capsule 100 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.36",
+      "name": "Trastuzumab",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 440 mg/50 mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.37",
+      "name": "Vinblastine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.1.38",
+      "name": "Vincristine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.2.1",
+      "name": "Bicalutamide",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.2.2",
+      "name": "Letrozole",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.2.3",
+      "name": "Leuprolide acetate",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for injection 3.75 mg",
+        "Powder for injection 11.25 mg",
+        "Powder for injection 22.5 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.2.4",
+      "name": "Prednisolone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Tablet 40 mg",
+        "Oral liquid 5 mg/5 mL (p)",
+        "Oral liquid 15 mg/5 mL (p)",
+        "Injection 20 mg/2 mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.2.5",
+      "name": "Tamoxifen",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 20 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.3.1",
+      "name": "Azathioprine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.3.2",
+      "name": "Cyclosporine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 25 mg",
+        "Capsule 50 mg",
+        "Capsule 100 mg",
+        "Oral liquid 100 mg/mL (p)",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.3.3",
+      "name": "Mycophenolate mofetil",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg",
+        "Tablet 500 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.3.4",
+      "name": "Tacrolimus",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 0.5 mg",
+        "Capsule 1 mg",
+        "Capsule 2 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.1",
+      "name": "Allopurinol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.2",
+      "name": "Amitriptyline",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 25 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.3",
+      "name": "Dexamethasone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Tablet 4 mg",
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.4",
+      "name": "Diazepam",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg",
+        "Tablet 5 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.5",
+      "name": "Filgrastim",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 300 mcg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.6",
+      "name": "Fluoxetine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 20 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.7",
+      "name": "Haloperidol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1.5 mg",
+        "Tablet 5 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.8",
+      "name": "Lactulose",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral liquid 10 g/15 mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.9",
+      "name": "Loperamide",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.10",
+      "name": "Metoclopramide",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Oral liquid 5 mg/5 mL (p)",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.11",
+      "name": "Mesna",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.12",
+      "name": "Midazolam",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.13",
+      "name": "Morphine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Modified Release Tablet 30 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.14",
+      "name": "Ondansetron",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 4 mg",
+        "Tablet 8 mg",
+        "Oral liquid 2 mg/5 mL (p)",
+        "Injection 2 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.15",
+      "name": "Tramadol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 50 mg",
+        "Capsule 100 mg",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "7.4.16",
+      "name": "Zoledronic acid",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 4 mg"
+      ],
+      "section_no": "7",
+      "section_title": "Anti-cancer agents including Immunosuppressives and Medicines used in Palliative Care"
+    },
+    {
+      "serial": "8.1.1",
+      "name": "Erythropoietin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2000 IU/mL",
+        "Injection 10000 IU/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.2",
+      "name": "Ferrous salts (a) Iron Dextran (b) Iron sorbitol citrate complex",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet equivalent to 60 mg of elemental iron",
+        "Injection 50 mg/mL",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.3",
+      "name": "Ferrous Salt (A)+ Folic acid (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 45 mg elemental iron (A)",
+        "+ 400 mcg (B)",
+        "Tablet 100 mg elemental iron",
+        "(A) + 500 mcg (B)",
+        "Oral liquid 20 mg elemental iron",
+        "(A) + 100 mcg/mL (B) (p)"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.4",
+      "name": "Folic Acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.5",
+      "name": "Hydroxocobalamin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.6",
+      "name": "Hydroxyurea",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 500 mg"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.1.7",
+      "name": "Iron sucrose",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 20 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.1",
+      "name": "Enoxaparin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg/ 0.4 mL",
+        "Injection 60 mg/ 0.6 mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.2",
+      "name": "Heparin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1000 IU/mL",
+        "Injection 5000 IU/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.3",
+      "name": "Phytomenadione (Vitamin K",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.4",
+      "name": "Protamine Sulphate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.5",
+      "name": "Tranexamic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "8.2.6",
+      "name": "Warfarin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1 mg",
+        "Tablet 2 mg",
+        "Tablet 3 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "8",
+      "section_title": "Medicines affecting Blood"
+    },
+    {
+      "serial": "9.1.1",
+      "name": "Fresh frozen plasma",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.1.2",
+      "name": "Platelet rich plasma/ Platelet concentrates",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.1.3",
+      "name": "Red blood cells/ Packed RBCs",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.1.4",
+      "name": "Whole blood",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.2.1",
+      "name": "Dextran-40",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 %"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.3.1",
+      "name": "Coagulation factor IX",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 600 IU"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.3.2",
+      "name": "Coagulation factor VIII",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 250 IU",
+        "Powder for Injection 500 IU"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "9.3.3",
+      "name": "Cryoprecipitate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "9",
+      "section_title": "Blood products and Plasma substitutes"
+    },
+    {
+      "serial": "10.1.1",
+      "name": "Diltiazem",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 30 mg",
+        "Tablet 60 mg",
+        "Modified Release Tablet 180 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.1.2",
+      "name": "Glyceryl trinitrate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Sublingual Tablet 0.5 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.1.3",
+      "name": "Isosorbide dinitrate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.1.4",
+      "name": "Metoprolol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg",
+        "Tablet 100 mg",
+        "Modified Release Tablet 100 mg",
+        "Injection 1 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.1",
+      "name": "Adenosine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 3 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.2",
+      "name": "Amiodarone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 200 mg",
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.3",
+      "name": "Digoxin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.25 mg",
+        "Oral liquid 0.05 mg/mL",
+        "Injection 0.25 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.4",
+      "name": "Esmolol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.5",
+      "name": "Lignocaine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2%"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.2.6",
+      "name": "Verapamil",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 40 mg",
+        "Tablet 80 mg",
+        "Injection 2.5 mg/ mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.1",
+      "name": "Amlodipine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.2",
+      "name": "Enalapril",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.3",
+      "name": "Hydrochlorothiazide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 12.5 mg",
+        "Tablet 25 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.4",
+      "name": "Labetalol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.5",
+      "name": "Ramipril",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2.5 mg",
+        "Tablet 5 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.6",
+      "name": "Sodium nitroprusside",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.3.7",
+      "name": "Telmisartan",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 20 mg",
+        "Tablet 40 mg",
+        "Tablet 80 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.4.1",
+      "name": "Digoxin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.25 mg",
+        "Oral liquid 0.05 mg/mL",
+        "Injection 0.25 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.4.2",
+      "name": "Dobutamine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 50 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.4.3",
+      "name": "Dopamine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.4.4",
+      "name": "Noradrenaline",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2 mg/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.4.5",
+      "name": "Spironolactone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.1",
+      "name": "Acetylsalicylic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Conventional/Effervescent/ Dispersible/",
+        "Enteric coated Tablets 150 mg",
+        "Conventional/Effervescent/ Dispersible/",
+        "Enteric coated Tablets 325 mg",
+        "Enteric coated Tablet 75 mg Enteric",
+        "coated Tablet 100 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.2",
+      "name": "Clopidogrel",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 75 mg",
+        "Tablet 150 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.3",
+      "name": "Dabigatran",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 110 mg",
+        "Tablet 150 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.4",
+      "name": "Enoxaparin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg/ 0.4 mL",
+        "Injection 60 mg/ 0.6 mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.5",
+      "name": "Heparin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 1000 IU/mL",
+        "Injection 5000 IU/mL"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.6",
+      "name": "Streptokinase",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 750,000 IU",
+        "Injection 15,00,000 IU"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.5.7",
+      "name": "Tenecteplase",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 30 mg/vial",
+        "Injection 40 mg/vial"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "10.6.1",
+      "name": "Atorvastatin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Tablet 40 mg",
+        "Tablet 80 mg"
+      ],
+      "section_no": "10",
+      "section_title": "Cardiovascular Medicines"
+    },
+    {
+      "serial": "11.1.1",
+      "name": "Clotrimazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 1 %",
+        "Lotion 1 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.2.1",
+      "name": "Framycetin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 1 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.2.2",
+      "name": "Fusidic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 2 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.2.3",
+      "name": "Silver sulphadiazine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 1 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.3.1",
+      "name": "Betamethasone valerate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Cream 0.05 %",
+        "Cream 0.1 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.3.2",
+      "name": "Calamine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Lotion (As per IP)"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.4.1",
+      "name": "Benzoyl peroxide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Gel 2.5 % - 5 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.4.2",
+      "name": "Coal tar (A) + Salicylic Acid (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 1 % (A) + 3 % (B)"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.4.3",
+      "name": "Podophyllin resin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 20 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.4.4",
+      "name": "Salicylic acid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Ointment 3-6 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.5.1",
+      "name": "Permethrin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Lotion 1 %",
+        "Cream 5 %"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "11.6.1",
+      "name": "Glycerin/glycerol mentioned in IP)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Topical"
+      ],
+      "section_no": "11",
+      "section_title": "Dermatological Medicines (Topical)"
+    },
+    {
+      "serial": "12.1.1",
+      "name": "Fluorescein",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Ophthalmic Strips"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.1.2",
+      "name": "Proparacaine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Eye Drops 0.5%"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.1.3",
+      "name": "Tropicamide",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Eye drop 1 %"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.2.1",
+      "name": "Barium sulphate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral Liquid 95% w/v"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.2.2",
+      "name": "Gadobenate dimeglumine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 529 mg/mL"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.2.3",
+      "name": "Iohexol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 140 to 350 mg iodine/mL"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "12.2.4",
+      "name": "Meglumine diatrizoate",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 60 % w/v",
+        "Injection 76 % w/v"
+      ],
+      "section_no": "12",
+      "section_title": "Diagnostic agents"
+    },
+    {
+      "serial": "13.1",
+      "name": "Haemodialysis fluid",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "13",
+      "section_title": "Dialysis components (Haemodialysis and Peritoneal Dialysis)"
+    },
+    {
+      "serial": "13.2",
+      "name": "Peritoneal dialysis solution",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "13",
+      "section_title": "Dialysis components (Haemodialysis and Peritoneal Dialysis)"
+    },
+    {
+      "serial": "14.1.1",
+      "name": "Chlorhexidine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 5% (Concentrate)"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.1.2",
+      "name": "Ethyl alcohol (Denatured)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 70%"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.1.3",
+      "name": "Hydrogen peroxide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 6 %"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.1.4",
+      "name": "Methylrosanilinium chloride (Gentian Violet)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Topical preparation 0.25% to 2%"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.1.5",
+      "name": "Povidone iodine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solution 4 % to 10 %"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.2.1",
+      "name": "Glutaraldehyde",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "14.2.2",
+      "name": "Potassium permanganate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Crystals for topical solution"
+      ],
+      "section_no": "14",
+      "section_title": "Antiseptics and Disinfectants"
+    },
+    {
+      "serial": "15.1",
+      "name": "Furosemide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 40 mg",
+        "Oral liquid 10 mg/mL",
+        "Injection 10 mg/ mL"
+      ],
+      "section_no": "15",
+      "section_title": "Diuretics"
+    },
+    {
+      "serial": "15.2",
+      "name": "Hydrochlorothiazide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg"
+      ],
+      "section_no": "15",
+      "section_title": "Diuretics"
+    },
+    {
+      "serial": "15.3",
+      "name": "Mannitol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 10 %",
+        "Injection 20 %"
+      ],
+      "section_no": "15",
+      "section_title": "Diuretics"
+    },
+    {
+      "serial": "15.4",
+      "name": "Spironolactone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg"
+      ],
+      "section_no": "15",
+      "section_title": "Diuretics"
+    },
+    {
+      "serial": "16.1",
+      "name": "Budesonide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Nasal Spray 50 mcg/dose",
+        "Nasal Spray 100 mcg/dose"
+      ],
+      "section_no": "16",
+      "section_title": "Ear, Nose and Throat Medicines"
+    },
+    {
+      "serial": "16.2",
+      "name": "Ciprofloxacin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.3 %"
+      ],
+      "section_no": "16",
+      "section_title": "Ear, Nose and Throat Medicines"
+    },
+    {
+      "serial": "16.3",
+      "name": "Clotrimazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 1 %"
+      ],
+      "section_no": "16",
+      "section_title": "Ear, Nose and Throat Medicines"
+    },
+    {
+      "serial": "16.4",
+      "name": "Xylometazoline",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Nasal drops 0.05 %",
+        "Nasal drops 0.1 %"
+      ],
+      "section_no": "16",
+      "section_title": "Ear, Nose and Throat Medicines"
+    },
+    {
+      "serial": "17.1.1",
+      "name": "Omeprazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 10 mg",
+        "Capsule 20 mg",
+        "Capsule 40 mg",
+        "Powder for oral liquid 20 mg"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.1.2",
+      "name": "Pantoprazole",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.2.1",
+      "name": "Domperidone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Oral Liquid 1 mg/mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.2.2",
+      "name": "Metoclopramide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.2.3",
+      "name": "Ondansetron",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 4 mg",
+        "Oral Liquid 2 mg/5 mL (p)",
+        "Injection 2 mg/ mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.3.1",
+      "name": "5-aminosalicylic acid (Mesalazine/ Mesalaine)",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 400 mg",
+        "Suppository 500 mg",
+        "Retention Enema"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.4.1",
+      "name": "Dicyclomine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Oral Solution 10 mg/5mL",
+        "Injection 10 mg/ mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.4.2",
+      "name": "Hyoscine butyl bromide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Injection 20 mg/ mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.5.1",
+      "name": "Bisacodyl",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Suppository 5 mg"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.5.2",
+      "name": "Ispaghula",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Granules/ Husk/ Powder"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.5.3",
+      "name": "Lactulose",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral Liquid 10 g/15 mL"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.6.1",
+      "name": "Oral rehydration salts",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.6.2",
+      "name": "Zinc Sulphate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Dispersible Tablet 20 mg"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "17.7.1",
+      "name": "Somatostatin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 3 mg"
+      ],
+      "section_no": "17",
+      "section_title": "Gastrointestinal Medicines"
+    },
+    {
+      "serial": "18.1.1",
+      "name": "Dexamethasone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.1.2",
+      "name": "Fludrocortisone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.1 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.1.3",
+      "name": "Hydrocortisone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Powder for Injection 100 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.1.4",
+      "name": "Methylprednisolone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40mg/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.1.5",
+      "name": "Prednisolone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 20 mg",
+        "Oral liquid 5 mg/5 mL (p)",
+        "Oral liquid 15 mg/5 mL (p)"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.1.1",
+      "name": "Ethinylestradiol (A)+ Levonorgestrel (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.03 mg (A) + Tablet 0.15 mg (B)"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.1.2",
+      "name": "Levonorgestrel",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.75 mg",
+        "Tablet 1.5 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.1.3",
+      "name": "Ormeloxifene (Centchroman)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 30 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.2.1",
+      "name": "Hormone releasing IUD",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Contains 52 mg of Levonorgestrel"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.2.2",
+      "name": "IUD containing Copper",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.2.3.1",
+      "name": "Condom",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed-as per the standards of Drugs",
+        "Rules, 1945"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.1",
+      "name": "Glimepiride",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1 mg",
+        "Tablet 2 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.2",
+      "name": "Insulin (Soluble)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 IU/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.3",
+      "name": "Insulin Intermediate Acting (NPH)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 IU/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.4",
+      "name": "Insulin Glargine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 IU/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.5",
+      "name": "Insulin Premix Injection 30:70 (Regular : NPH)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 IU/mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.6",
+      "name": "Metformin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 1000 mg",
+        "Modified release Tablet 1000 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.1.7",
+      "name": "Teneligliptin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 20 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.3.2.1",
+      "name": "Glucose",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 25 %"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.4.1",
+      "name": "Clomiphene citrate",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 50 mg",
+        "Tablet 100 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.4.2",
+      "name": "Human chorionic gonadotropin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2000 IU",
+        "Injection 5000 IU",
+        "Injection 10000 IU"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.5.1",
+      "name": "Medroxyprogesterone acetate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Injection 150 mg/ mL"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.5.2",
+      "name": "Norethisterone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.6.1",
+      "name": "Carbimazole",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "18.6.2",
+      "name": "Levothyroxine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 12.5 mcg to 150 mcg*",
+        "(*Several strengths are available in market",
+        "such as 12.5,25,50,62.5, 75, 88,100,",
+        "112mcg. Therefore, it was considered to",
+        "give a range of available strengths)"
+      ],
+      "section_no": "18",
+      "section_title": "Hormones, other Endocrine Medicines and Contraceptives"
+    },
+    {
+      "serial": "19.1.1",
+      "name": "Tuberculin, Purified Protein derivative",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.1",
+      "name": "Anti-rabies immunoglobulin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.2",
+      "name": "Anti-tetanus immunoglobulin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.3",
+      "name": "Anti-D immunoglobulin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.4",
+      "name": "Diphtheria antitoxin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.5",
+      "name": "Hepatitis B immunoglobulin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.6",
+      "name": "Human normal immunoglobulin",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.2.7",
+      "name": "Snake Venom Antiserum",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "a) Soluble/ liquid polyvalent -",
+        "As Licensed",
+        "b) Lyophilized polyvalent - As Licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.1",
+      "name": "BCG vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.2",
+      "name": "DPT+ Hib+ Hep B vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.3",
+      "name": "DPT vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.4",
+      "name": "Hepatitis B vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.5",
+      "name": "Japanese encephalitis vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.6",
+      "name": "Measles vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.7",
+      "name": "Oral poliomyelitis vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.8",
+      "name": "Rotavirus vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.3.9",
+      "name": "Tetanus toxoid",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "19.4.1",
+      "name": "Rabies vaccine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "19",
+      "section_title": "Immunologicals"
+    },
+    {
+      "serial": "20.1",
+      "name": "Alprostadil",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.5 mg/mL"
+      ],
+      "section_no": "20",
+      "section_title": "Medicines for Neonatal Care"
+    },
+    {
+      "serial": "20.2",
+      "name": "Caffeine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral liquid 20 mg/mL",
+        "Injection 20 mg/mL"
+      ],
+      "section_no": "20",
+      "section_title": "Medicines for Neonatal Care"
+    },
+    {
+      "serial": "20.3",
+      "name": "Surfactant",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Suspension for intratracheal instillation (As",
+        "licensed)"
+      ],
+      "section_no": "20",
+      "section_title": "Medicines for Neonatal Care"
+    },
+    {
+      "serial": "21.1.1",
+      "name": "Acyclovir",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Ointment 3%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.1.2",
+      "name": "Ciprofloxacin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.3%",
+        "Ointment 0.3%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.1.3",
+      "name": "Natamycin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 5 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.1.4",
+      "name": "Povidone iodine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 5 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.2.1",
+      "name": "Prednisolone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 1 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.3.1",
+      "name": "Proparacaine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.5 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.4.1",
+      "name": "Acetazolamide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 250 mg"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.4.2",
+      "name": "Latanoprost",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.005 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.4.3",
+      "name": "Pilocarpine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 2 %",
+        "Drops 4 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.4.4",
+      "name": "Timolol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.25 %",
+        "Drops 0.5 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.5.1",
+      "name": "Atropine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 1%",
+        "Ointment 1%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.5.2",
+      "name": "Homatropine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 2%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.5.3",
+      "name": "Phenylephrine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 5 %",
+        "Drops 10 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.5.4",
+      "name": "Tropicamide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 1 %"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.6.1",
+      "name": "Carboxymethyl cellulose",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Drops 0.5%",
+        "Drops 1%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "21.6.2",
+      "name": "Hydroxypropyl methylcellulose",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 2%"
+      ],
+      "section_no": "21",
+      "section_title": "Ophthalmological Medicines"
+    },
+    {
+      "serial": "22.1.1",
+      "name": "Dinoprostone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Gel 0.5 mg"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.1.2",
+      "name": "Methylergometrine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.125 mg",
+        "Injection 0.2 mg/mL"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.1.3",
+      "name": "Mifepristone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.1.4",
+      "name": "Misoprostol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mcg",
+        "Tablet 200 mcg"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.1.5",
+      "name": "Oxytocin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 5 IU/mL",
+        "Injection 10 IU/mL"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.2.1",
+      "name": "Betamethasone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "22.2.2",
+      "name": "Nifedipine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg"
+      ],
+      "section_no": "22",
+      "section_title": "Oxytocics and Antioxytocics"
+    },
+    {
+      "serial": "23.1.1",
+      "name": "Clozapine",
+      "levels": [
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 25 mg",
+        "Tablet 50 mg",
+        "Tablet 100 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.1.2",
+      "name": "Fluphenazine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 25 mg/mL",
+        "Dosage form(",
+        "s)",
+        "and strength(s)"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.1.3",
+      "name": "Haloperidol",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg",
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Oral liquid 2 mg/5 mL",
+        "Injection 5 mg/mL"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.1.4",
+      "name": "Risperidone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 1 mg",
+        "Tablet 2 mg",
+        "Tablet 4 mg",
+        "Oral liquid 1 mg/mL",
+        "Injection (Long acting) 25 mg",
+        "Injection (Long acting) 37.5 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.1.1",
+      "name": "Amitriptyline",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 25 mg",
+        "Tablet 50 mg",
+        "Tablet 75 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.1.2",
+      "name": "Escitalopram",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg",
+        "Tablet 20 mg",
+        "Capsule 10 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.1.3",
+      "name": "Fluoxetine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 20 mg",
+        "Capsule 40 mg",
+        "Capsule 60 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.2.1",
+      "name": "Lithium",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 300 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.2.2",
+      "name": "Sodium valproate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 200 mg",
+        "Tablet 300 mg",
+        "Tablet 500 mg",
+        "Modified Release –",
+        "Tablet 300 mg",
+        "Tablet 500 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.2.2.3",
+      "name": "Carbamazepine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Modified Release –",
+        "Tablet 200 mg",
+        "Tablet 400 mg",
+        "Oral liquid 100 mg/5 mL (p)"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.3.1",
+      "name": "Clonazepam",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.25 mg",
+        "Tablet 0.5 mg",
+        "Tablet 1 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.3.2",
+      "name": "Zolpidem",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 5 mg",
+        "Tablet 10 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.4.1",
+      "name": "Clomipramine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 10 mg",
+        "Capsule 25 mg",
+        "Capsule 75 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.4.2",
+      "name": "Fluoxetine",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Capsule 10 mg",
+        "Capsule 20 mg",
+        "Capsule 40 mg",
+        "Capsule 60 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.5.1",
+      "name": "Buprenorphine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet (Sub-lingual) 0.4 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.5.2",
+      "name": "Buprenorphine (A) Naloxone (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet (Sub-lingual) 0.4 mg (A)",
+        "+ 0.1 mg (B)",
+        "Tablet (Sub-lingual) 2 mg (A) +",
+        "0.5 mg (B)"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "23.5.3",
+      "name": "Nicotine (for nicotine replacement therapy)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral Dosage forms 2 mg",
+        "Oral Dosage forms 4 mg"
+      ],
+      "section_no": "23",
+      "section_title": "Medicines used in treatment of Psychiatric Disorders"
+    },
+    {
+      "serial": "24.1.1",
+      "name": "Budesonide",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Inhalation (MDI/DPI) 100 mcg/dose",
+        "Inhalation (MDI/DPI) 200 mcg/dose",
+        "Respirator solution for use in nebulizer 0.5",
+        "mg/mL",
+        "Respirator solution for use in",
+        "nebulizer 1 mg/mL"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.2",
+      "name": "Budesonide (A) + Formoterol (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Inhalation (MDI/DPI) 100 mcg (A)",
+        "+ 6 mcg (B)",
+        "Inhalation (MDI/DPI) 200 mcg (A)",
+        "+ 6 mcg (B)",
+        "Inhalation (MDI/DPI) 400 mcg (A)",
+        "+ 6 mcg (B)"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.3",
+      "name": "Hydrocortisone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Powder for Injection 100 mg",
+        "Powder for Injection 200 mg"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.4",
+      "name": "Ipratropium",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Inhalation (MDI/DPI) 20 mcg/dose",
+        "Respirator solution for use in nebulizer 250",
+        "mcg/mL"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.5",
+      "name": "Montelukast",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 4 mg",
+        "Tablet 5 mg",
+        "(including chewable tablets)",
+        "Tablet 10 mg"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.6",
+      "name": "Salbutamol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 2 mg",
+        "Tablet 4 mg",
+        "Oral liquid 2 mg/5 mL",
+        "Inhalation (MDI/DPI*) 100 mcg/dose",
+        "Respirator Solution",
+        "(Solution for Nebulizer 5 mg/mL)"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "24.1.7",
+      "name": "Tiotropium",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Inhalation (MDI) 9 mcg/dose",
+        "Inhalation (DPI) 18 mcg/dose"
+      ],
+      "section_no": "24",
+      "section_title": "Medicines acting on the Respiratory tract"
+    },
+    {
+      "serial": "25.1.1",
+      "name": "Glucose",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 5 %",
+        "Injection 10 %",
+        "Injection 25 %",
+        "Injection 50 %"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.2",
+      "name": "Glucose(A) + Sodium chloride (B)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 5% (A) + 0.9 % (B)"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.3",
+      "name": "Oral rehydration salts",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.4",
+      "name": "Potassium chloride",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Oral liquid 500 mg/5 mL",
+        "Injection 150 mg/mL"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.5",
+      "name": "Ringer lactate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection (as per IP)"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.6",
+      "name": "Sodium bicarbonate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection (as per IP)"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.1.7",
+      "name": "Sodium chloride",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 0.9%",
+        "Injection 3%"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "25.2.1",
+      "name": "Water for Injection",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection"
+      ],
+      "section_no": "25",
+      "section_title": "Solutions correcting Water, Electrolyte disturbances and Acid-base disturbances"
+    },
+    {
+      "serial": "26.1",
+      "name": "Ascorbic acid (Vitamin C)",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Tablet 500 mg"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.2",
+      "name": "Calcium carbonate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 625 mg (equivalent to elemental",
+        "calcium 250 mg)",
+        "Tablet 1250 mg (equivalent to elemental",
+        "calcium 500 mg)"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.3",
+      "name": "Calcium gluconate",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 100 mg/mL"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.4",
+      "name": "Cholecalciferol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Solid oral dosage form 1000 IU Solid oral",
+        "dosage form 60000 IU Oral liquid 400",
+        "IU/mL"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.5",
+      "name": "Pyridoxine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg",
+        "Tablet 50 mg",
+        "Tablet 100 mg"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.6",
+      "name": "Riboflavin",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 10 mg"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.7",
+      "name": "Thiamine",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 100 mg",
+        "Injection 100 mg/mL",
+        "Capsule/Tablet 50000 IU (including",
+        "Chewable Tablet)",
+        "Oral liquid 100000 IU/mL Injection 50000"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "26.8",
+      "name": "Vitamin A",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "IU/mL"
+      ],
+      "section_no": "26",
+      "section_title": "Vitamins and Minerals"
+    },
+    {
+      "serial": "27.1",
+      "name": "Dexamethasone",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 0.5 mg",
+        "Tablet 2 mg",
+        "Tablet 4 mg",
+        "Oral liquid 0.5 mg/5 mL (p)",
+        "Injection 4 mg/mL"
+      ],
+      "section_no": "27",
+      "section_title": "Medicines for COVID-19 management"
+    },
+    {
+      "serial": "27.2",
+      "name": "Enoxaparin",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg/ 0.4 mL",
+        "Injection 60 mg/ 0.6 mL"
+      ],
+      "section_no": "27",
+      "section_title": "Medicines for COVID-19 management"
+    },
+    {
+      "serial": "27.3",
+      "name": "Methylprednisolone",
+      "levels": [
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Injection 40 mg/mL"
+      ],
+      "section_no": "27",
+      "section_title": "Medicines for COVID-19 management"
+    },
+    {
+      "serial": "27.4",
+      "name": "Paracetamol",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "Tablet 500 mg",
+        "Tablet 650 mg",
+        "Oral liquid 120 mg/5 mL (p)",
+        "Oral Liquid 125 mg/5 mL (p)",
+        "Oral Liquid 250 mg/5 mL (p)"
+      ],
+      "section_no": "27",
+      "section_title": "Medicines for COVID-19 management"
+    },
+    {
+      "serial": "27.5",
+      "name": "Oxygen",
+      "levels": [
+        "P",
+        "S",
+        "T"
+      ],
+      "dosage_forms": [
+        "As licensed for medical purpose"
+      ],
+      "section_no": "27",
+      "section_title": "Medicines for COVID-19 management"
+    },
+    {
+      "serial": "28.1",
+      "name": "Bare Metal Stents (BMS)",
+      "levels": [],
+      "dosage_forms": [],
+      "section_no": "28",
+      "section_title": "Coronary Stents"
+    },
+    {
+      "serial": "28.2",
+      "name": "Drug Eluting Stents (DES) which include metallic DES and Bioresorbable Vascular Scaffold (BVS)/ Biodegradable stents",
+      "levels": [],
+      "dosage_forms": [],
+      "section_no": "28",
+      "section_title": "Coronary Stents"
+    },
+    {
+      "serial": "29.1",
+      "name": "Foot and Mouth Disease (Trivalent) Oil adjuvant vaccine",
+      "levels": [],
+      "dosage_forms": [],
+      "section_no": "29",
+      "section_title": "Medicines for animal use"
+    },
+    {
+      "serial": "29.2",
+      "name": "Brucella Abortus (S19 strain) Vaccine, Live Freeze Dried",
+      "levels": [],
+      "dosage_forms": [],
+      "section_no": "29",
+      "section_title": "Medicines for animal use"
+    }
+  ]
+}

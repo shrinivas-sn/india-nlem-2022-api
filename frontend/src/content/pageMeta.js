@@ -12,6 +12,11 @@ export const PAGE_META = {
     description:
       'Endpoint reference, healthcare level filters (P/S/T), Schedule I serial lookup, and OpenAPI 3.1 specification.',
   },
+  nlem2022List: {
+    title: 'NLEM 2022 Medicine List — All Essential Medicines',
+    description:
+      'The full National List of Essential Medicines 2022 (NLEM): every medicine by therapeutic section, dosage form and P/S/T level. Free.',
+  },
   playground: {
     title: 'API Playground | NLEM 2022 API',
     description:
@@ -42,6 +47,7 @@ export const PAGE_META = {
 export function metaForPath(pathname) {
   if (pathname === '/') return PAGE_META.home;
   if (pathname === '/docs') return PAGE_META.docs;
+  if (pathname === '/nlem-2022-list') return PAGE_META.nlem2022List;
   if (pathname === '/playground') return PAGE_META.playground;
   if (pathname === '/guides') return PAGE_META.guides;
   if (pathname === '/status') return PAGE_META.status;
