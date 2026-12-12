@@ -58,7 +58,7 @@ export default function HomePage() {
   return (
     <div className="page-stack">
       <section className="card">
-        <h1>NLEM 2022 Essential Medicines API</h1>
+        <h1>NLEM 2022 API: National List of Essential Medicines</h1>
         <p className="hero-lead">
           Keyless JSON REST API indexing all {snapshot.meta.counts.medicines} Schedule I essential medicines across {snapshot.meta.counts.sections} therapeutic sections from India&apos;s National List of Essential Medicines 2022 (Gazette S.O. 5249(E)). For reference only, not medical advice.
         </p>

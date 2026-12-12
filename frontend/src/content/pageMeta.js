@@ -3,9 +3,9 @@ import { GUIDES } from './guidesData.js';
 
 export const PAGE_META = {
   home: {
-    title: 'NLEM 2022 API | Essential Medicines Schedule I',
+    title: 'NLEM 2022 API — Essential Medicines List India, Free',
     description:
-      `Keyless REST API indexing ${COUNTS.medicines} Schedule I medicines across ${COUNTS.sections} therapeutic sections and Primary/Secondary/Tertiary tiers.`,
+      "Free, keyless API for India's National List of Essential Medicines 2022 (NLEM): medicines by therapeutic section, dosage form and care level.",
   },
   docs: {
     title: 'API Docs | NLEM 2022 Essential Medicines API',
